@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blood Moon Alliance Guide</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#000;
+color:white;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px;
+text-align:center;
+}
+
+.logo{
+width:420px;
+max-width:95%;
+margin-bottom:30px;
+}
+
+h1{
+color:#cc0000;
+margin-bottom:40px;
+text-shadow:0 0 10px #ff0000;
+}
+
+.languages{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+gap:20px;
+}
+
+.lang{
+background:#1a1a1a;
+border:1px solid #333;
+border-radius:12px;
+padding:20px;
+text-decoration:none;
+color:white;
+font-size:18px;
+transition:all 0.25s ease;
+position:relative;
+overflow:hidden;
+cursor:pointer;
+}
+
+.lang img{
+width:40px;
+display:block;
+margin:auto;
+margin-bottom:10px;
+}
+
+.lang:hover{
+background:#2a2a2a;
+border-color:#aa0000;
+transform:scale(1.07);
+box-shadow:0 0 15px rgba(255,0,0,0.6);
+}
+
+/* efekt światła */
+
+.lang::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,0,0,0.35),transparent);
+transition:0.5s;
+}
+
+.lang:hover::before{
+left:100%;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="pic/logo.png" class="logo">
+
+<h1>Select Language</h1>
+
+<div class="languages">
+
+<a class="lang" href="#" onclick="setLang('en')">
+<img src="https://flagcdn.com/w40/gb.png">
+English
+</a>
+
+<a class="lang" href="#" onclick="setLang('pt')">
+<img src="https://flagcdn.com/w40/pt.png">
+Português
+</a>
+
+<a class="lang" href="#" onclick="setLang('fr')">
+<img src="https://flagcdn.com/w40/fr.png">
+Français
+</a>
+
+<a class="lang" href="#" onclick="setLang('de')">
+<img src="https://flagcdn.com/w40/de.png">
+Deutsch
+</a>
+
+<a class="lang" href="#" onclick="setLang('cs')">
+<img src="https://flagcdn.com/w40/cz.png">
+Čeština
+</a>
+
+<a class="lang" href="#" onclick="setLang('pl')">
+<img src="https://flagcdn.com/w40/pl.png">
+Polski
+</a>
+
+<a class="lang" href="#" onclick="setLang('it')">
+<img src="https://flagcdn.com/w40/it.png">
+Italiano
+</a>
+
+<a class="lang" href="#" onclick="setLang('es')">
+<img src="https://flagcdn.com/w40/es.png">
+Español
+</a>
+
+<a class="lang" href="#" onclick="setLang('tr')">
+<img src="https://flagcdn.com/w40/tr.png">
+Turkish
+</a>
+
+<a class="lang" href="#" onclick="setLang('ru')">
+<img src="https://flagcdn.com/w40/ru.png">
+Русский
+</a>
+
+<a class="lang" href="#" onclick="setLang('br')">
+<img src="https://flagcdn.com/w40/br.png">
+Português (BR)
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+function setLang(lang){
+
+localStorage.setItem("lang", lang);
+
+/* małe opóźnienie żeby zapis był pewny */
+
+setTimeout(()=>{
+window.location.href="menu.html";
+},50);
+
+}
+
+</script>
+
+</body>
+</html>

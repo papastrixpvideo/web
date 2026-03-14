@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title id="page_title"></title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#000;
+color:white;
+}
+
+.loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+color:#ff0000;
+z-index:999;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+}
+
+.logo{
+width:200px;
+display:block;
+margin:auto;
+margin-bottom:20px;
+}
+
+h1{
+text-align:center;
+color:#ff0000;
+text-shadow:0 0 10px #ff0000;
+margin-bottom:40px;
+}
+
+.step{
+margin-bottom:45px;
+}
+
+.step-title{
+color:#ff4444;
+font-weight:bold;
+font-size:22px;
+margin-bottom:10px;
+}
+
+.guide-img{
+display:block;
+margin:20px auto;
+max-width:260px;
+width:70%;
+border-radius:10px;
+border:1px solid #333;
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:40px;
+color:#888;
+text-decoration:none;
+}
+
+.back:hover{
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="loader" id="loader">
+Loading...
+</div>
+
+<div class="container">
+
+<img src="pic/logo.png" class="logo">
+
+<h1 id="title"></h1>
+
+<p id="intro1"></p>
+<p id="intro2"></p>
+
+<div class="step">
+
+<div class="step-title" id="step1_title"></div>
+
+<p id="step1_text"></p>
+
+<img src="pic/b1.jpg" class="guide-img">
+
+</div>
+
+<div class="step">
+
+<div class="step-title" id="step2_title"></div>
+
+<p id="step2_text"></p>
+
+<img src="pic/b2.jpg" class="guide-img">
+
+</div>
+
+<div class="step">
+
+<div class="step-title" id="step3_title"></div>
+
+<p id="step3_text"></p>
+
+<img src="pic/b3.jpg" class="guide-img">
+
+</div>
+
+<a class="back" href="menu.html" id="back"></a>
+
+</div>
+
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en";
+
+fetch("lang/ava_castle.json")
+
+.then(res=>res.json())
+
+.then(data=>{
+
+const t = data[lang] || data["en"];
+
+document.title = t.page_title;
+
+document.getElementById("title").textContent = t.title;
+
+document.getElementById("intro1").textContent = t.intro1;
+document.getElementById("intro2").textContent = t.intro2;
+
+document.getElementById("step1_title").textContent = t.step1_title;
+document.getElementById("step1_text").textContent = t.step1_text;
+
+document.getElementById("step2_title").textContent = t.step2_title;
+document.getElementById("step2_text").textContent = t.step2_text;
+
+document.getElementById("step3_title").textContent = t.step3_title;
+document.getElementById("step3_text").textContent = t.step3_text;
+
+document.getElementById("back").textContent = t.back;
+
+document.getElementById("loader").style.display="none";
+
+});
+
+</script>
+
+</body>
+</html>

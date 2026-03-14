@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title id="page_title"></title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#000;
+color:white;
+line-height:1.6;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+}
+
+.logo{
+width:200px;
+display:block;
+margin:auto;
+margin-bottom:20px;
+}
+
+h1{
+text-align:center;
+color:#cc0000;
+text-shadow:0 0 10px #ff0000;
+margin-bottom:30px;
+}
+
+.step{
+margin-bottom:25px;
+}
+
+.step-title{
+color:#ff4444;
+font-weight:bold;
+margin-bottom:5px;
+}
+
+ul li{
+margin-bottom:12px;
+}
+
+.icon{
+width:22px;
+vertical-align:middle;
+margin-left:5px;
+margin-right:3px;
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:40px;
+color:#888;
+text-decoration:none;
+}
+
+.back:hover{
+color:white;
+}
+
+.guide-img{
+display:block;
+margin:15px auto;
+max-width:180px;
+width:70%;
+border-radius:10px;
+border:1px solid #333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="pic/logo.png" class="logo">
+
+<h1 id="title"></h1>
+
+<div class="step">
+<div class="step-title" id="step1_title"></div>
+<div id="step1_text"></div>
+</div>
+
+<div class="step">
+<div class="step-title" id="step2_title"></div>
+<div id="step2_text"></div>
+<img src="pic/s1.jpg" class="guide-img">
+</div>
+
+<div class="step">
+
+<div class="step-title" id="step3_title"></div>
+
+<ul>
+
+<li id="tank1">
+<img src="pic/s2.jpg" class="icon">
+</li>
+
+<li id="tank2">
+<img src="pic/s2.jpg" class="icon">
+</li>
+
+<li id="dps1">
+<img src="pic/s3.jpg" class="icon">
+</li>
+
+<li id="dps2">
+<img src="pic/s3.jpg" class="icon">
+</li>
+
+<li id="support">
+<img src="pic/s4.jpg" class="icon">
+</li>
+
+</ul>
+
+</div>
+
+<div class="step">
+
+<div class="step-title" id="step4_title"></div>
+<div id="step4_text"></div>
+
+</div>
+
+<a class="back" href="menu.html" id="back"></a>
+
+</div>
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en";
+
+fetch("lang/guide.json")
+.then(res=>res.json())
+.then(data=>{
+
+const t = data[lang] || data["en"];
+
+document.title = t.page_title;
+
+document.getElementById("title").textContent = t.title;
+
+document.getElementById("step1_title").textContent = t.step1_title;
+document.getElementById("step1_text").textContent = t.step1_text;
+
+document.getElementById("step2_title").textContent = t.step2_title;
+document.getElementById("step2_text").textContent = t.step2_text;
+
+document.getElementById("step3_title").textContent = t.step3_title;
+
+document.getElementById("tank1").insertAdjacentText("afterbegin",t.tank1+" ");
+document.getElementById("tank2").insertAdjacentText("afterbegin",t.tank2+" ");
+document.getElementById("dps1").insertAdjacentText("afterbegin",t.dps1+" ");
+document.getElementById("dps2").insertAdjacentText("afterbegin",t.dps2+" ");
+document.getElementById("support").insertAdjacentText("afterbegin",t.support+" ");
+
+document.getElementById("step4_title").textContent = t.step4_title;
+document.getElementById("step4_text").textContent = t.step4_text;
+
+document.getElementById("back").textContent = t.back;
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+{
+"en":{
+"page_title":"Blood Moon Guide",
+"menu_title":"Alliance Guide",
+"team":"Team Building",
+"armor":"Armor & Weapons",
+"lab":"PvE Research",
+"shield":"Castle Protection",
+"caravan":"Guild Caravan",
+"rat":"Cheese Trap Event",
+"kingdom":"Kingdom Rules",
+"guild":"Guild Rules",
+"back":"← Change Language"
+},
+
+"pl":{
+"page_title":"Poradnik Blood Moon",
+"menu_title":"Poradnik Sojuszu",
+"team":"Budowa Drużyny",
+"armor":"Zbroja i Broń",
+"lab":"Badania PvE",
+"shield":"Ochrona Zamku",
+"caravan":"Karawana Gildii",
+"rat":"Wydarzenie Pułapka na Myszy",
+"kingdom":"Zasady Królestwa",
+"guild":"Zasady Gildii",
+"back":"← Zmień język"
+},
+
+"de":{
+"page_title":"Blood Moon Leitfaden",
+"menu_title":"Allianz Leitfaden",
+"team":"Team Aufbau",
+"armor":"Rüstung und Waffen",
+"lab":"PvE Forschung",
+"shield":"Burg Schutz",
+"caravan":"Gilden Karawane",
+"rat":"Käsefalle Event",
+"kingdom":"Königreich Regeln",
+"guild":"Gilden Regeln",
+"back":"← Sprache ändern"
+},
+
+"fr":{
+"page_title":"Guide Blood Moon",
+"menu_title":"Guide d'Alliance",
+"team":"Formation d'équipe",
+"armor":"Armure et armes",
+"lab":"Recherche PvE",
+"shield":"Protection du château",
+"caravan":"Caravane de guilde",
+"rat":"Événement piège à fromage",
+"kingdom":"Règles du royaume",
+"guild":"Règles de guilde",
+"back":"← Changer la langue"
+},
+
+"it":{
+"page_title":"Guida Blood Moon",
+"menu_title":"Guida dell'Alleanza",
+"team":"Formazione squadra",
+"armor":"Armatura e armi",
+"lab":"Ricerca PvE",
+"shield":"Protezione castello",
+"caravan":"Carovana gilda",
+"rat":"Evento trappola per topi",
+"kingdom":"Regole del regno",
+"guild":"Regole gilda",
+"back":"← Cambia lingua"
+},
+
+"es":{
+"page_title":"Guía Blood Moon",
+"menu_title":"Guía de la alianza",
+"team":"Formación de equipo",
+"armor":"Armadura y armas",
+"lab":"Investigación PvE",
+"shield":"Protección del castillo",
+"caravan":"Caravana del gremio",
+"rat":"Evento trampa de queso",
+"kingdom":"Reglas del reino",
+"guild":"Reglas del gremio",
+"back":"← Cambiar idioma"
+},
+
+"pt":{
+"page_title":"Guia Blood Moon",
+"menu_title":"Guia da Aliança",
+"team":"Formação de equipe",
+"armor":"Armadura e armas",
+"lab":"Pesquisa PvE",
+"shield":"Proteção do castelo",
+"caravan":"Caravana da guilda",
+"rat":"Evento armadilha de queijo",
+"kingdom":"Regras do reino",
+"guild":"Regras da guilda",
+"back":"← Mudar idioma"
+},
+
+"br":{
+"page_title":"Guia Blood Moon",
+"menu_title":"Guia da Aliança",
+"team":"Formação de time",
+"armor":"Armadura e armas",
+"lab":"Pesquisa PvE",
+"shield":"Proteção do castelo",
+"caravan":"Caravana da guilda",
+"rat":"Evento armadilha de queijo",
+"kingdom":"Regras do reino",
+"guild":"Regras da guilda",
+"back":"← Mudar idioma"
+},
+
+"cs":{
+"page_title":"Blood Moon průvodce",
+"menu_title":"Průvodce aliance",
+"team":"Tvorba týmu",
+"armor":"Brnění a zbraně",
+"lab":"PvE výzkum",
+"shield":"Ochrana hradu",
+"caravan":"Karavana gildy",
+"rat":"Událost sýrová past",
+"kingdom":"Pravidla království",
+"guild":"Pravidla gildy",
+"back":"← Změnit jazyk"
+},
+
+"tr":{
+"page_title":"Blood Moon Rehberi",
+"menu_title":"İttifak Rehberi",
+"team":"Takım Kurma",
+"armor":"Zırh ve Silah",
+"lab":"PvE Araştırma",
+"shield":"Kale Koruması",
+"caravan":"Lonca Karavanı",
+"rat":"Peynir Tuzağı Etkinliği",
+"kingdom":"Krallık Kuralları",
+"guild":"Lonca Kuralları",
+"back":"← Dil değiştir"
+},
+
+"ru":{
+"page_title":"Гайд Blood Moon",
+"menu_title":"Гайд Альянса",
+"team":"Создание команды",
+"armor":"Броня и оружие",
+"lab":"Исследования PvE",
+"shield":"Защита замка",
+"caravan":"Караван гильдии",
+"rat":"Событие Сырная ловушка",
+"kingdom":"Правила королевства",
+"guild":"Правила гильдии",
+"back":"← Сменить язык"
+}
+}

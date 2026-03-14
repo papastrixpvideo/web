@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title id="page_title"></title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#000000;
+color:white;
+line-height:1.6;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:40px 20px;
+}
+
+.logo{
+width:200px;
+display:block;
+margin:auto;
+margin-bottom:20px;
+}
+
+h1{
+text-align:center;
+color:#cc0000;
+text-shadow:0 0 10px #ff0000;
+margin-bottom:40px;
+}
+
+.step{
+margin-bottom:40px;
+}
+
+.step-title{
+color:#ff4444;
+font-weight:bold;
+font-size:22px;
+margin-bottom:10px;
+}
+
+.guide-img{
+display:block;
+margin:20px auto;
+max-width:260px;
+width:70%;
+border-radius:10px;
+border:1px solid #333;
+}
+
+ul li{
+margin-bottom:12px;
+}
+
+.highlight{
+color:#ff3333;
+font-weight:bold;
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:40px;
+color:#888;
+text-decoration:none;
+font-size:18px;
+}
+
+.back:hover{
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="pic/logo.png" class="logo">
+
+<h1 id="title"></h1>
+
+
+<p id="intro1"></p>
+<p id="intro2"></p>
+
+<p id="list_title"></p>
+
+<ul>
+
+<li id="l1"></li>
+<li id="l2"></li>
+<li id="l3"></li>
+<li id="l4"></li>
+<li id="l5"></li>
+<li id="l6"></li>
+<li id="l7"></li>
+<li id="l8"></li>
+<li id="l9"></li>
+
+</ul>
+
+<p class="highlight" id="important"></p>
+
+
+<div class="step">
+
+<div class="step-title" id="step1_title"></div>
+
+<p id="step1_text"></p>
+
+<img src="pic/a1.jpg" class="guide-img">
+
+</div>
+
+
+<div class="step">
+
+<div class="step-title" id="step2_title"></div>
+
+<p id="step2_text"></p>
+
+<img src="pic/a2.jpg" class="guide-img">
+
+</div>
+
+
+<div class="step">
+
+<div class="step-title" id="step3_title"></div>
+
+<p id="step3_text"></p>
+
+<img src="pic/a3.jpg" class="guide-img">
+<img src="pic/a4.jpg" class="guide-img">
+<img src="pic/a5.jpg" class="guide-img">
+<img src="pic/a6.jpg" class="guide-img">
+
+</div>
+
+
+<a class="back" href="menu.html" id="back"></a>
+
+</div>
+
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en";
+
+fetch("lang/pve_tree.json")
+.then(res => res.json())
+.then(data => {
+
+const t = data[lang];
+
+document.title = t.page_title;
+
+document.getElementById("title").textContent = t.title;
+
+document.getElementById("intro1").textContent = t.intro1;
+document.getElementById("intro2").textContent = t.intro2;
+
+document.getElementById("list_title").textContent = t.list_title;
+
+document.getElementById("l1").textContent = t.l1;
+document.getElementById("l2").textContent = t.l2;
+document.getElementById("l3").textContent = t.l3;
+document.getElementById("l4").textContent = t.l4;
+document.getElementById("l5").textContent = t.l5;
+document.getElementById("l6").textContent = t.l6;
+document.getElementById("l7").textContent = t.l7;
+document.getElementById("l8").textContent = t.l8;
+document.getElementById("l9").textContent = t.l9;
+
+document.getElementById("important").textContent = t.important;
+
+document.getElementById("step1_title").textContent = t.step1_title;
+document.getElementById("step1_text").textContent = t.step1_text;
+
+document.getElementById("step2_title").textContent = t.step2_title;
+document.getElementById("step2_text").textContent = t.step2_text;
+
+document.getElementById("step3_title").textContent = t.step3_title;
+document.getElementById("step3_text").textContent = t.step3_text;
+
+document.getElementById("back").textContent = t.back;
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,370 @@
+{
+"en":{
+"page_title":"Armor and Weapon",
+"title":"Armor and Weapon – order matters",
+
+"why_title":"Why armor and weapons are so important",
+"why1":"Armor and weapons significantly increase a hero's power by improving attack, defense and health.",
+"why2":"Ultimately every hero should have a full UR golden set.",
+"why3":"Since resources are limited, the order of equipping gear is very important.",
+
+"order_title":"Order – the golden rule of building power",
+
+"s1":"1. First armor for the main tank",
+"s2":"2. Then boots for the main tank",
+"s3":"3. Next armor for the second tank",
+"s4":"4. Next boots for the second tank",
+"s5":"5. Sword for the main attacker",
+"s6":"6. Gloves for the main attacker",
+"s7":"7. Sword for the second attacker",
+"s8":"8. Gloves for the second attacker",
+"s9":"9. Armor for the main attacker",
+"s10":"10. Boots for the main attacker",
+"s11":"11. Armor for the second attacker",
+"s12":"12. Boots for the second attacker",
+"s13":"13. Sword for the support",
+"s14":"14. Gloves for the support",
+"s15":"15. Sword for the main tank",
+"s16":"16. Gloves for the main tank",
+"s17":"17. Sword for the second tank",
+"s18":"18. Gloves for the second tank",
+"s19":"19. Armor for the support",
+"s20":"20. Boots for the support",
+
+"upgrade_title":"Upgrade order",
+"u1":"Upgrade items in the same order in which they were equipped.",
+"u2":"First upgrade everything to <span class='blue'>+10</span>.",
+"u3":"Then repeat until everything reaches <span class='blue'>+20</span>.",
+"u4":"Finally upgrade everything to <span class='blue'>+40</span>.",
+
+"back":"← Back to menu"
+},
+
+"pl":{
+"page_title":"Zbroja i bron",
+"title":"Zbroja i bron – kolejnosc ma znaczenie",
+
+"why_title":"Dlaczego zbroja i bron sa tak wazne",
+"why1":"Zbroja i bron znaczaco zwiekszaja sile bohatera poprzez zwiekszenie ataku, obrony i zdrowia.",
+"why2":"Docelowo kazdy bohater powinien miec pelny zlota zestaw UR.",
+"why3":"Poniewaz zasoby sa ograniczone kolejnosc zakladania ekwipunku jest bardzo wazna.",
+
+"order_title":"Kolejnosc – zlota zasada budowania mocy",
+
+"s1":"1. Najpierw zbroja dla glownego tanka",
+"s2":"2. Potem buty dla glownego tanka",
+"s3":"3. Nastepnie zbroja dla drugiego tanka",
+"s4":"4. Nastepnie buty dla drugiego tanka",
+"s5":"5. Miecz dla glownego atakujacego",
+"s6":"6. Rekawice dla glownego atakujacego",
+"s7":"7. Miecz dla drugiego atakujacego",
+"s8":"8. Rekawice dla drugiego atakujacego",
+"s9":"9. Zbroja dla glownego atakujacego",
+"s10":"10. Buty dla glownego atakujacego",
+"s11":"11. Zbroja dla drugiego atakujacego",
+"s12":"12. Buty dla drugiego atakujacego",
+"s13":"13. Miecz dla wsparcia",
+"s14":"14. Rekawice dla wsparcia",
+"s15":"15. Miecz dla glownego tanka",
+"s16":"16. Rekawice dla glownego tanka",
+"s17":"17. Miecz dla drugiego tanka",
+"s18":"18. Rekawice dla drugiego tanka",
+"s19":"19. Zbroja dla wsparcia",
+"s20":"20. Buty dla wsparcia",
+
+"upgrade_title":"Kolejnosc ulepszania",
+"u1":"Przedmioty ulepszaj w tej samej kolejnosci w jakiej zostaly zalozone.",
+"u2":"Najpierw ulepsz wszystko do <span class='blue'>+10</span>.",
+"u3":"Nastepnie powtarzaj az wszystko osiagnie <span class='blue'>+20</span>.",
+"u4":"Na koncu ulepsz wszystko do <span class='blue'>+40</span>.",
+
+"back":"← Powrot do menu"
+},
+
+"de":{
+"page_title":"Rüstung und Waffe",
+"title":"Rüstung und Waffe – die Reihenfolge ist wichtig",
+
+"why_title":"Warum Rüstung und Waffen so wichtig sind",
+"why1":"Rüstung und Waffen erhöhen die Stärke eines Helden erheblich, indem sie Angriff, Verteidigung und Gesundheit steigern.",
+"why2":"Idealerweise sollte jeder Held ein vollständiges goldenes UR-Set besitzen.",
+"why3":"Da Ressourcen begrenzt sind, ist die Reihenfolge beim Ausrüsten sehr wichtig.",
+
+"order_title":"Reihenfolge – die goldene Regel zum Aufbau von Stärke",
+
+"s1":"1. Zuerst Rüstung für den Haupttank",
+"s2":"2. Dann Stiefel für den Haupttank",
+"s3":"3. Danach Rüstung für den zweiten Tank",
+"s4":"4. Danach Stiefel für den zweiten Tank",
+"s5":"5. Schwert für den Hauptangreifer",
+"s6":"6. Handschuhe für den Hauptangreifer",
+"s7":"7. Schwert für den zweiten Angreifer",
+"s8":"8. Handschuhe für den zweiten Angreifer",
+"s9":"9. Rüstung für den Hauptangreifer",
+"s10":"10. Stiefel für den Hauptangreifer",
+"s11":"11. Rüstung für den zweiten Angreifer",
+"s12":"12. Stiefel für den zweiten Angreifer",
+"s13":"13. Schwert für die Unterstützung",
+"s14":"14. Handschuhe für die Unterstützung",
+"s15":"15. Schwert für den Haupttank",
+"s16":"16. Handschuhe für den Haupttank",
+"s17":"17. Schwert für den zweiten Tank",
+"s18":"18. Handschuhe für den zweiten Tank",
+"s19":"19. Rüstung für die Unterstützung",
+"s20":"20. Stiefel für die Unterstützung",
+
+"upgrade_title":"Reihenfolge der Verbesserungen",
+"u1":"Verbessere Gegenstände in der gleichen Reihenfolge, in der sie ausgerüstet wurden.",
+"u2":"Verbessere zuerst alles auf <span class='blue'>+10</span>.",
+"u3":"Wiederhole danach, bis alles <span class='blue'>+20</span> erreicht.",
+"u4":"Zum Schluss verbessere alles auf <span class='blue'>+40</span>.",
+
+"back":"← Zurück zum Menü"
+},
+
+"fr":{
+"page_title":"Armure et arme",
+"title":"Armure et arme – l'ordre est important",
+
+"why_title":"Pourquoi l'armure et les armes sont importantes",
+"why1":"L'armure et les armes augmentent considérablement la puissance d'un héros en améliorant l'attaque, la défense et la santé.",
+"why2":"Idéalement chaque héros devrait posséder un ensemble UR doré complet.",
+"why3":"Comme les ressources sont limitées, l'ordre d'équipement est très important.",
+
+"order_title":"Ordre – la règle d'or pour augmenter la puissance",
+
+"s1":"1. D'abord l'armure pour le tank principal",
+"s2":"2. Puis les bottes pour le tank principal",
+"s3":"3. Ensuite l'armure pour le second tank",
+"s4":"4. Ensuite les bottes pour le second tank",
+"s5":"5. Épée pour l'attaquant principal",
+"s6":"6. Gants pour l'attaquant principal",
+"s7":"7. Épée pour le second attaquant",
+"s8":"8. Gants pour le second attaquant",
+"s9":"9. Armure pour l'attaquant principal",
+"s10":"10. Bottes pour l'attaquant principal",
+"s11":"11. Armure pour le second attaquant",
+"s12":"12. Bottes pour le second attaquant",
+"s13":"13. Épée pour le soutien",
+"s14":"14. Gants pour le soutien",
+"s15":"15. Épée pour le tank principal",
+"s16":"16. Gants pour le tank principal",
+"s17":"17. Épée pour le second tank",
+"s18":"18. Gants pour le second tank",
+"s19":"19. Armure pour le soutien",
+"s20":"20. Bottes pour le soutien",
+
+"upgrade_title":"Ordre d'amélioration",
+"u1":"Améliore les objets dans le même ordre que leur équipement.",
+"u2":"Améliore d'abord tout jusqu'à <span class='blue'>+10</span>.",
+"u3":"Répète ensuite jusqu'à atteindre <span class='blue'>+20</span>.",
+"u4":"Enfin améliore tout jusqu'à <span class='blue'>+40</span>.",
+
+"back":"← Retour au menu"
+},
+
+"es":{
+"page_title":"Armadura y arma",
+"title":"Armadura y arma – el orden importa",
+
+"why_title":"Por qué la armadura y las armas son importantes",
+"why1":"La armadura y las armas aumentan significativamente el poder del héroe al mejorar el ataque, la defensa y la salud.",
+"why2":"Idealmente cada héroe debería tener un conjunto UR dorado completo.",
+"why3":"Como los recursos son limitados, el orden de equipar el equipo es muy importante.",
+
+"order_title":"Orden – la regla de oro para aumentar el poder",
+
+"s1":"1. Primero armadura para el tanque principal",
+"s2":"2. Luego botas para el tanque principal",
+"s3":"3. Después armadura para el segundo tanque",
+"s4":"4. Después botas para el segundo tanque",
+"s5":"5. Espada para el atacante principal",
+"s6":"6. Guantes para el atacante principal",
+"s7":"7. Espada para el segundo atacante",
+"s8":"8. Guantes para el segundo atacante",
+"s9":"9. Armadura para el atacante principal",
+"s10":"10. Botas para el atacante principal",
+"s11":"11. Armadura para el segundo atacante",
+"s12":"12. Botas para el segundo atacante",
+"s13":"13. Espada para el soporte",
+"s14":"14. Guantes para el soporte",
+"s15":"15. Espada para el tanque principal",
+"s16":"16. Guantes para el tanque principal",
+"s17":"17. Espada para el segundo tanque",
+"s18":"18. Guantes para el segundo tanque",
+"s19":"19. Armadura para el soporte",
+"s20":"20. Botas para el soporte",
+
+"upgrade_title":"Orden de mejora",
+"u1":"Mejora los objetos en el mismo orden en que fueron equipados.",
+"u2":"Primero mejora todo hasta <span class='blue'>+10</span>.",
+"u3":"Luego repite hasta que todo alcance <span class='blue'>+20</span>.",
+"u4":"Finalmente mejora todo hasta <span class='blue'>+40</span>.",
+
+"back":"← Volver al menú"
+},
+
+"it":{
+"page_title":"Armatura e arma",
+"title":"Armatura e arma – l'ordine è importante",
+
+"why_title":"Perché armatura e armi sono importanti",
+"why1":"Armature e armi aumentano notevolmente la potenza dell'eroe migliorando attacco, difesa e salute.",
+"why2":"Idealmente ogni eroe dovrebbe avere un set UR dorato completo.",
+"why3":"Poiché le risorse sono limitate, l'ordine di equipaggiamento è molto importante.",
+
+"order_title":"Ordine – la regola d'oro per aumentare la potenza",
+
+"s1":"1. Prima l'armatura per il tank principale",
+"s2":"2. Poi gli stivali per il tank principale",
+"s3":"3. Poi l'armatura per il secondo tank",
+"s4":"4. Poi gli stivali per il secondo tank",
+"s5":"5. Spada per l'attaccante principale",
+"s6":"6. Guanti per l'attaccante principale",
+"s7":"7. Spada per il secondo attaccante",
+"s8":"8. Guanti per il secondo attaccante",
+"s9":"9. Armatura per l'attaccante principale",
+"s10":"10. Stivali per l'attaccante principale",
+"s11":"11. Armatura per il secondo attaccante",
+"s12":"12. Stivali per il secondo attaccante",
+"s13":"13. Spada per il supporto",
+"s14":"14. Guanti per il supporto",
+"s15":"15. Spada per il tank principale",
+"s16":"16. Guanti per il tank principale",
+"s17":"17. Spada per il secondo tank",
+"s18":"18. Guanti per il secondo tank",
+"s19":"19. Armatura per il supporto",
+"s20":"20. Stivali per il supporto",
+
+"upgrade_title":"Ordine di potenziamento",
+"u1":"Potenzia gli oggetti nello stesso ordine in cui sono stati equipaggiati.",
+"u2":"Prima potenzia tutto fino a <span class='blue'>+10</span>.",
+"u3":"Poi ripeti finché tutto raggiunge <span class='blue'>+20</span>.",
+"u4":"Infine potenzia tutto fino a <span class='blue'>+40</span>.",
+
+"back":"← Torna al menu"
+},
+
+"ru":{
+"page_title":"Броня и оружие",
+"title":"Броня и оружие – порядок имеет значение",
+
+"why_title":"Почему броня и оружие так важны",
+"why1":"Броня и оружие значительно увеличивают силу героя, повышая атаку, защиту и здоровье.",
+"why2":"В идеале каждый герой должен иметь полный золотой комплект UR.",
+"why3":"Поскольку ресурсы ограничены, порядок экипировки очень важен.",
+
+"order_title":"Порядок – золотое правило увеличения силы",
+
+"s1":"1. Сначала броня для основного танка",
+"s2":"2. Затем ботинки для основного танка",
+"s3":"3. Затем броня для второго танка",
+"s4":"4. Затем ботинки для второго танка",
+"s5":"5. Меч для основного атакующего",
+"s6":"6. Перчатки для основного атакующего",
+"s7":"7. Меч для второго атакующего",
+"s8":"8. Перчатки для второго атакующего",
+"s9":"9. Броня для основного атакующего",
+"s10":"10. Ботинки для основного атакующего",
+"s11":"11. Броня для второго атакующего",
+"s12":"12. Ботинки для второго атакующего",
+"s13":"13. Меч для поддержки",
+"s14":"14. Перчатки для поддержки",
+"s15":"15. Меч для основного танка",
+"s16":"16. Перчатки для основного танка",
+"s17":"17. Меч для второго танка",
+"s18":"18. Перчатки для второго танка",
+"s19":"19. Броня для поддержки",
+"s20":"20. Ботинки для поддержки",
+
+"upgrade_title":"Порядок улучшения",
+"u1":"Улучшайте предметы в том же порядке, в котором они были экипированы.",
+"u2":"Сначала улучшите всё до <span class='blue'>+10</span>.",
+"u3":"Затем повторяйте, пока всё не достигнет <span class='blue'>+20</span>.",
+"u4":"В конце улучшите всё до <span class='blue'>+40</span>.",
+
+"back":"← Назад в меню"
+},
+
+"tr":{
+"page_title":"Zırh ve Silah",
+"title":"Zırh ve Silah – sıralama önemlidir",
+
+"why_title":"Zırh ve silahlar neden önemlidir",
+"why1":"Zırh ve silahlar saldırı, savunma ve sağlığı artırarak kahramanın gücünü önemli ölçüde artırır.",
+"why2":"İdeal olarak her kahramanın tam bir UR altın seti olmalıdır.",
+"why3":"Kaynaklar sınırlı olduğu için ekipman takma sırası çok önemlidir.",
+
+"order_title":"Sıralama – güç oluşturmanın altın kuralı",
+
+"s1":"1. Önce ana tank için zırh",
+"s2":"2. Sonra ana tank için botlar",
+"s3":"3. Ardından ikinci tank için zırh",
+"s4":"4. Ardından ikinci tank için botlar",
+"s5":"5. Ana saldırgan için kılıç",
+"s6":"6. Ana saldırgan için eldiven",
+"s7":"7. İkinci saldırgan için kılıç",
+"s8":"8. İkinci saldırgan için eldiven",
+"s9":"9. Ana saldırgan için zırh",
+"s10":"10. Ana saldırgan için botlar",
+"s11":"11. İkinci saldırgan için zırh",
+"s12":"12. İkinci saldırgan için botlar",
+"s13":"13. Destek için kılıç",
+"s14":"14. Destek için eldiven",
+"s15":"15. Ana tank için kılıç",
+"s16":"16. Ana tank için eldiven",
+"s17":"17. İkinci tank için kılıç",
+"s18":"18. İkinci tank için eldiven",
+"s19":"19. Destek için zırh",
+"s20":"20. Destek için botlar",
+
+"upgrade_title":"Yükseltme sırası",
+"u1":"Eşyaları takıldıkları sıraya göre yükseltin.",
+"u2":"Önce her şeyi <span class='blue'>+10</span>'a yükseltin.",
+"u3":"Ardından her şey <span class='blue'>+20</span>'ye ulaşana kadar tekrarlayın.",
+"u4":"Son olarak her şeyi <span class='blue'>+40</span>'a yükseltin.",
+
+"back":"← Menüye dön"
+},
+
+"cs":{
+"page_title":"Brnění a zbraň",
+"title":"Brnění a zbraň – pořadí je důležité",
+
+"why_title":"Proč jsou brnění a zbraně důležité",
+"why1":"Brnění a zbraně výrazně zvyšují sílu hrdiny tím, že zvyšují útok, obranu a zdraví.",
+"why2":"Ideálně by měl mít každý hrdina kompletní zlatý set UR.",
+"why3":"Protože jsou zdroje omezené, pořadí vybavení je velmi důležité.",
+
+"order_title":"Pořadí – zlaté pravidlo budování síly",
+
+"s1":"1. Nejprve brnění pro hlavního tanka",
+"s2":"2. Poté boty pro hlavního tanka",
+"s3":"3. Poté brnění pro druhého tanka",
+"s4":"4. Poté boty pro druhého tanka",
+"s5":"5. Meč pro hlavního útočníka",
+"s6":"6. Rukavice pro hlavního útočníka",
+"s7":"7. Meč pro druhého útočníka",
+"s8":"8. Rukavice pro druhého útočníka",
+"s9":"9. Brnění pro hlavního útočníka",
+"s10":"10. Boty pro hlavního útočníka",
+"s11":"11. Brnění pro druhého útočníka",
+"s12":"12. Boty pro druhého útočníka",
+"s13":"13. Meč pro podporu",
+"s14":"14. Rukavice pro podporu",
+"s15":"15. Meč pro hlavního tanka",
+"s16":"16. Rukavice pro hlavního tanka",
+"s17":"17. Meč pro druhého tanka",
+"s18":"18. Rukavice pro druhého tanka",
+"s19":"19. Brnění pro podporu",
+"s20":"20. Boty pro podporu",
+
+"upgrade_title":"Pořadí vylepšování",
+"u1":"Vylepšujte předměty ve stejném pořadí, v jakém byly nasazeny.",
+"u2":"Nejprve vylepšete vše na <span class='blue'>+10</span>.",
+"u3":"Poté opakujte, dokud vše nedosáhne <span class='blue'>+20</span>.",
+"u4":"Nakonec vylepšete vše na <span class='blue'>+40</span>.",
+
+"back":"← Zpět do menu"
+}
+}

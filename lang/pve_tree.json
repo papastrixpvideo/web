@@ -1,0 +1,298 @@
+{
+"en":{
+"page_title":"PvE Research Tree",
+"title":"Technology tree required for effective PvE combat",
+
+"intro1":"The most important research tree for PvE is Squad 1. It increases the basic stats of your army during battles against monsters and PvE events on the world map.",
+"intro2":"This tree increases:",
+
+"list_title":"",
+
+"l1":"troop attack",
+"l2":"troop health",
+"l3":"troop defense",
+"l4":"reduces the number of soldiers dying during monster battles",
+"l5":"reduces losses when attacking other player bases",
+"l6":"reduces losses when defending your base",
+"l7":"increases army march speed",
+"l8":"increases resource gathering capacity",
+"l9":"increases gathering speed",
+
+"important":"This tree should be fully upgraded first!",
+
+"step1_title":"Step 1 – Open the laboratory",
+"step1_text":"Find the laboratory building in your city and open the research panel.",
+
+"step2_title":"Step 2 – Select Squad 1",
+"step2_text":"In the technology tree select the Squad 1 tab and start upgrading technologies.",
+
+"step3_title":"Step 3 – Maximize all skills",
+"step3_text":"Upgrade all technologies in the Squad 1 tree to the maximum level.",
+
+"back":"← Back to menu"
+},
+
+"pl":{
+"page_title":"Drzewo badan PvE",
+"title":"Drzewo technologii wymagane do skutecznej walki PvE",
+
+"intro1":"Najwazniejszym drzewem badan dla PvE jest Squad 1. Zwieksza ono podstawowe statystyki twojej armii podczas walki z potworami i wydarzen PvE na mapie swiata.",
+"intro2":"To drzewo zwieksza:",
+
+"list_title":"",
+
+"l1":"atak wojsk",
+"l2":"zdrowie wojsk",
+"l3":"obrone wojsk",
+"l4":"zmniejsza liczbe zolnierzy ginacych podczas walki z potworami",
+"l5":"zmniejsza straty podczas ataku na inne bazy graczy",
+"l6":"zmniejsza straty podczas obrony twojej bazy",
+"l7":"zwieksza predkosc marszu armii",
+"l8":"zwieksza pojemnosc zbierania surowcow",
+"l9":"zwieksza predkosc zbierania",
+
+"important":"To drzewo powinno byc maksymalnie rozwiniete jako pierwsze!",
+
+"step1_title":"Krok 1 – Otworz laboratorium",
+"step1_text":"Znajdz budynek laboratorium w swoim miescie i otworz panel badan.",
+
+"step2_title":"Krok 2 – Wybierz Squad 1",
+"step2_text":"W drzewie technologii wybierz zakladke Squad 1 i rozpocznij ulepszanie technologii.",
+
+"step3_title":"Krok 3 – Maksymalizuj wszystkie umiejetnosci",
+"step3_text":"Ulepsz wszystkie technologie w drzewie Squad 1 do maksymalnego poziomu.",
+
+"back":"← Powrot do menu"
+},
+
+"de":{
+"page_title":"PvE Forschungsbaum",
+"title":"Technologiebaum für effektive PvE-Kämpfe",
+
+"intro1":"Der wichtigste Forschungsbaum für PvE ist Squad 1. Er erhöht die grundlegenden Werte deiner Armee während Kämpfen gegen Monster und PvE-Events auf der Weltkarte.",
+"intro2":"Dieser Baum erhöht:",
+
+"list_title":"",
+
+"l1":"Angriff der Truppen",
+"l2":"Gesundheit der Truppen",
+"l3":"Verteidigung der Truppen",
+"l4":"verringert die Anzahl der Soldaten, die im Kampf gegen Monster sterben",
+"l5":"verringert Verluste beim Angriff auf andere Spielerbasen",
+"l6":"verringert Verluste bei der Verteidigung deiner Basis",
+"l7":"erhöht die Marschgeschwindigkeit der Armee",
+"l8":"erhöht die Sammelkapazität für Ressourcen",
+"l9":"erhöht die Sammelgeschwindigkeit",
+
+"important":"Dieser Baum sollte zuerst vollständig ausgebaut werden!",
+
+"step1_title":"Schritt 1 – Öffne das Labor",
+"step1_text":"Finde das Laborgebäude in deiner Stadt und öffne das Forschungsfenster.",
+
+"step2_title":"Schritt 2 – Wähle Squad 1",
+"step2_text":"Wähle im Technologiebaum die Registerkarte Squad 1 und beginne mit dem Upgrade der Technologien.",
+
+"step3_title":"Schritt 3 – Maximiere alle Fähigkeiten",
+"step3_text":"Verbessere alle Technologien im Squad 1 Baum auf das maximale Level.",
+
+"back":"← Zurück zum Menü"
+},
+
+"fr":{
+"page_title":"Arbre de recherche PvE",
+"title":"Arbre technologique nécessaire pour un PvE efficace",
+
+"intro1":"L'arbre de recherche le plus important pour le PvE est Squad 1. Il augmente les statistiques de base de votre armée lors des combats contre les monstres et des événements PvE sur la carte du monde.",
+"intro2":"Cet arbre augmente :", 
+
+"list_title":"",
+
+"l1":"attaque des troupes",
+"l2":"santé des troupes",
+"l3":"défense des troupes",
+"l4":"réduit le nombre de soldats mourant lors des combats contre les monstres",
+"l5":"réduit les pertes lors des attaques contre les bases d'autres joueurs",
+"l6":"réduit les pertes lors de la défense de votre base",
+"l7":"augmente la vitesse de marche de l'armée",
+"l8":"augmente la capacité de collecte des ressources",
+"l9":"augmente la vitesse de collecte",
+
+"important":"Cet arbre doit être amélioré au maximum en premier !",
+
+"step1_title":"Étape 1 – Ouvrir le laboratoire",
+"step1_text":"Trouvez le bâtiment du laboratoire dans votre ville et ouvrez le panneau de recherche.",
+
+"step2_title":"Étape 2 – Sélectionner Squad 1",
+"step2_text":"Dans l'arbre technologique sélectionnez l'onglet Squad 1 et commencez à améliorer les technologies.",
+
+"step3_title":"Étape 3 – Maximiser toutes les compétences",
+"step3_text":"Améliorez toutes les technologies de l'arbre Squad 1 au niveau maximum.",
+
+"back":"← Retour au menu"
+},
+
+"es":{
+"page_title":"Árbol de investigación PvE",
+"title":"Árbol de tecnología necesario para combate PvE eficaz",
+
+"intro1":"El árbol de investigación más importante para PvE es Squad 1. Aumenta las estadísticas básicas de tu ejército durante las batallas contra monstruos y eventos PvE en el mapa mundial.",
+"intro2":"Este árbol aumenta:",
+
+"list_title":"",
+
+"l1":"ataque de tropas",
+"l2":"salud de tropas",
+"l3":"defensa de tropas",
+"l4":"reduce la cantidad de soldados que mueren durante batallas contra monstruos",
+"l5":"reduce pérdidas al atacar bases de otros jugadores",
+"l6":"reduce pérdidas al defender tu base",
+"l7":"aumenta la velocidad de marcha del ejército",
+"l8":"aumenta la capacidad de recolección de recursos",
+"l9":"aumenta la velocidad de recolección",
+
+"important":"¡Este árbol debe ser mejorado completamente primero!",
+
+"step1_title":"Paso 1 – Abrir el laboratorio",
+"step1_text":"Encuentra el edificio del laboratorio en tu ciudad y abre el panel de investigación.",
+
+"step2_title":"Paso 2 – Seleccionar Squad 1",
+"step2_text":"En el árbol tecnológico selecciona la pestaña Squad 1 y comienza a mejorar las tecnologías.",
+
+"step3_title":"Paso 3 – Maximizar todas las habilidades",
+"step3_text":"Mejora todas las tecnologías del árbol Squad 1 al nivel máximo.",
+
+"back":"← Volver al menú"
+},
+
+"it":{
+"page_title":"Albero di ricerca PvE",
+"title":"Albero tecnologico necessario per un combattimento PvE efficace",
+
+"intro1":"L'albero di ricerca più importante per il PvE è Squad 1. Aumenta le statistiche base del tuo esercito durante le battaglie contro mostri e gli eventi PvE sulla mappa mondiale.",
+"intro2":"Questo albero aumenta:",
+
+"list_title":"",
+
+"l1":"attacco delle truppe",
+"l2":"salute delle truppe",
+"l3":"difesa delle truppe",
+"l4":"riduce il numero di soldati che muoiono durante le battaglie contro mostri",
+"l5":"riduce le perdite quando attacchi basi di altri giocatori",
+"l6":"riduce le perdite quando difendi la tua base",
+"l7":"aumenta la velocità di marcia dell'esercito",
+"l8":"aumenta la capacità di raccolta delle risorse",
+"l9":"aumenta la velocità di raccolta",
+
+"important":"Questo albero dovrebbe essere potenziato al massimo per primo!",
+
+"step1_title":"Passo 1 – Apri il laboratorio",
+"step1_text":"Trova l'edificio del laboratorio nella tua città e apri il pannello di ricerca.",
+
+"step2_title":"Passo 2 – Seleziona Squad 1",
+"step2_text":"Nell'albero tecnologico seleziona la scheda Squad 1 e inizia a migliorare le tecnologie.",
+
+"step3_title":"Passo 3 – Massimizza tutte le abilità",
+"step3_text":"Potenzia tutte le tecnologie dell'albero Squad 1 al livello massimo.",
+
+"back":"← Torna al menu"
+},
+
+"ru":{
+"page_title":"Дерево исследований PvE",
+"title":"Дерево технологий для эффективного PvE",
+
+"intro1":"Самое важное дерево исследований для PvE — Squad 1. Оно увеличивает базовые характеристики вашей армии во время сражений с монстрами и PvE-событий на карте мира.",
+"intro2":"Это дерево увеличивает:",
+
+"list_title":"",
+
+"l1":"атаку войск",
+"l2":"здоровье войск",
+"l3":"защиту войск",
+"l4":"уменьшает количество солдат, погибающих в боях с монстрами",
+"l5":"уменьшает потери при атаке на базы других игроков",
+"l6":"уменьшает потери при защите вашей базы",
+"l7":"увеличивает скорость марша армии",
+"l8":"увеличивает вместимость сбора ресурсов",
+"l9":"увеличивает скорость сбора",
+
+"important":"Это дерево должно быть прокачано первым до максимума!",
+
+"step1_title":"Шаг 1 – Откройте лабораторию",
+"step1_text":"Найдите здание лаборатории в вашем городе и откройте панель исследований.",
+
+"step2_title":"Шаг 2 – Выберите Squad 1",
+"step2_text":"В дереве технологий выберите вкладку Squad 1 и начните улучшать технологии.",
+
+"step3_title":"Шаг 3 – Максимизируйте все навыки",
+"step3_text":"Улучшите все технологии в дереве Squad 1 до максимального уровня.",
+
+"back":"← Назад в меню"
+},
+
+"tr":{
+"page_title":"PvE Araştırma Ağacı",
+"title":"Etkili PvE savaşları için teknoloji ağacı",
+
+"intro1":"PvE için en önemli araştırma ağacı Squad 1'dir. Dünya haritasındaki canavar savaşları ve PvE etkinlikleri sırasında ordunuzun temel istatistiklerini artırır.",
+"intro2":"Bu ağaç şunları artırır:",
+
+"list_title":"",
+
+"l1":"birlik saldırısı",
+"l2":"birlik sağlığı",
+"l3":"birlik savunması",
+"l4":"canavar savaşlarında ölen asker sayısını azaltır",
+"l5":"diğer oyuncu üslerine saldırırken kayıpları azaltır",
+"l6":"üssünü savunurken kayıpları azaltır",
+"l7":"ordu yürüyüş hızını artırır",
+"l8":"kaynak toplama kapasitesini artırır",
+"l9":"toplama hızını artırır",
+
+"important":"Bu ağaç önce tamamen geliştirilmelidir!",
+
+"step1_title":"Adım 1 – Laboratuvarı aç",
+"step1_text":"Şehrinde laboratuvar binasını bul ve araştırma panelini aç.",
+
+"step2_title":"Adım 2 – Squad 1'i seç",
+"step2_text":"Teknoloji ağacında Squad 1 sekmesini seç ve teknolojileri geliştirmeye başla.",
+
+"step3_title":"Adım 3 – Tüm yetenekleri maksimuma çıkar",
+"step3_text":"Squad 1 ağacındaki tüm teknolojileri maksimum seviyeye yükselt.",
+
+"back":"← Menüye dön"
+},
+
+"cs":{
+"page_title":"Výzkumný strom PvE",
+"title":"Technologický strom potřebný pro efektivní PvE boj",
+
+"intro1":"Nejdůležitější výzkumný strom pro PvE je Squad 1. Zvyšuje základní statistiky tvé armády během bojů s monstry a PvE událostí na mapě světa.",
+"intro2":"Tento strom zvyšuje:",
+
+"list_title":"",
+
+"l1":"útok jednotek",
+"l2":"zdraví jednotek",
+"l3":"obranu jednotek",
+"l4":"snižuje počet vojáků umírajících během bojů s monstry",
+"l5":"snižuje ztráty při útoku na základny jiných hráčů",
+"l6":"snižuje ztráty při obraně tvé základny",
+"l7":"zvyšuje rychlost pochodu armády",
+"l8":"zvyšuje kapacitu sběru surovin",
+"l9":"zvyšuje rychlost sběru",
+
+"important":"Tento strom by měl být jako první plně vylepšen!",
+
+"step1_title":"Krok 1 – Otevři laboratoř",
+"step1_text":"Najdi budovu laboratoře ve svém městě a otevři panel výzkumu.",
+
+"step2_title":"Krok 2 – Vyber Squad 1",
+"step2_text":"V technologickém stromu vyber kartu Squad 1 a začni vylepšovat technologie.",
+
+"step3_title":"Krok 3 – Maximalizuj všechny schopnosti",
+"step3_text":"Vylepši všechny technologie ve stromu Squad 1 na maximální úroveň.",
+
+"back":"← Zpět do menu"
+}
+}

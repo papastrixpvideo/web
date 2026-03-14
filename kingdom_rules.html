@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title id="page_title"></title>
+
+<style>
+
+body{
+background:#000;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+h1{
+text-align:center;
+color:#ff3300;
+font-size:42px;
+text-shadow:0 0 15px #ff3300;
+margin-bottom:40px;
+}
+
+.rule{
+background:#111;
+border:1px solid #333;
+border-radius:14px;
+padding:25px;
+margin-bottom:25px;
+}
+
+.rule-title{
+color:#ffaa33;
+font-size:24px;
+margin-bottom:10px;
+}
+
+.rule-text{
+color:#ddd;
+font-size:18px;
+line-height:1.6;
+}
+
+.sub{
+margin-top:10px;
+margin-left:15px;
+color:#ccc;
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:40px;
+color:#888;
+text-decoration:none;
+font-size:18px;
+}
+
+.back:hover{
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="title"></h1>
+
+
+<div class="rule">
+
+<div class="rule-title" id="rule1_title"></div>
+
+<div class="rule-text sub" id="rule1_a"></div>
+<div class="rule-text sub" id="rule1_b"></div>
+
+</div>
+
+
+
+<div class="rule">
+
+<div class="rule-title" id="rule2_title"></div>
+
+<div class="rule-text sub" id="rule2_a"></div>
+<div class="rule-text sub" id="rule2_b"></div>
+
+</div>
+
+
+
+<div class="rule">
+
+<div class="rule-title" id="rule3_title"></div>
+
+<div class="rule-text sub" id="rule3_a"></div>
+<div class="rule-text sub" id="rule3_b"></div>
+<div class="rule-text sub" id="rule3_c"></div>
+
+</div>
+
+
+<a class="back" href="menu.html" id="back"></a>
+
+</div>
+
+
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en";
+
+fetch("lang/kingdom_rules.json")
+.then(res => res.json())
+.then(data => {
+
+const t = data[lang];
+
+document.title = t.page_title;
+
+document.getElementById("title").textContent = t.title;
+
+document.getElementById("rule1_title").textContent = t.rule1_title;
+document.getElementById("rule1_a").textContent = t.rule1_a;
+document.getElementById("rule1_b").textContent = t.rule1_b;
+
+document.getElementById("rule2_title").textContent = t.rule2_title;
+document.getElementById("rule2_a").textContent = t.rule2_a;
+document.getElementById("rule2_b").textContent = t.rule2_b;
+
+document.getElementById("rule3_title").textContent = t.rule3_title;
+document.getElementById("rule3_a").textContent = t.rule3_a;
+document.getElementById("rule3_b").textContent = t.rule3_b;
+document.getElementById("rule3_c").textContent = t.rule3_c;
+
+document.getElementById("back").textContent = t.back;
+
+});
+
+</script>
+
+</body>
+</html>

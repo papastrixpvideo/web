@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Manifest</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+background:radial-gradient(circle at top,#1a1a1a 0%,#000 70%);
+overflow-x:hidden;
+}
+
+/* RADIOACTIVE SYMBOL */
+
+body::after{
+content:"☣";
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:600px;
+color:rgba(255,60,0,0.03);
+pointer-events:none;
+z-index:0;
+}
+
+/* SPARKS CANVAS */
+
+#sparks{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:1;
+}
+
+/* CONTAINER */
+
+.container{
+position:relative;
+z-index:2;
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+/* TITLE */
+
+h1{
+text-align:center;
+color:#ff3300;
+font-size:52px;
+text-shadow:
+0 0 10px #ff3300,
+0 0 30px #ff3300,
+0 0 60px #ff0000;
+letter-spacing:4px;
+margin-bottom:20px;
+}
+
+/* LINE */
+
+.manifest-line{
+height:3px;
+width:100%;
+margin:40px 0;
+background:linear-gradient(90deg,transparent,#ff3300,transparent);
+box-shadow:0 0 20px #ff3300;
+}
+
+/* RULE CARDS */
+
+.rule{
+background:linear-gradient(180deg,#141414,#080808);
+border:1px solid #333;
+border-radius:12px;
+padding:30px;
+margin-bottom:30px;
+box-shadow:0 0 20px rgba(255,0,0,0.1);
+transition:all .35s;
+opacity:0;
+transform:translateY(40px);
+}
+
+.rule:hover{
+transform:translateY(-8px) scale(1.02);
+border-color:#ff3300;
+box-shadow:
+0 0 20px rgba(255,60,0,0.4),
+0 0 40px rgba(255,60,0,0.2);
+}
+
+/* TITLES */
+
+.rule-title{
+font-size:26px;
+color:#ffaa33;
+margin-bottom:15px;
+text-transform:uppercase;
+letter-spacing:1px;
+text-shadow:0 0 10px rgba(255,170,50,0.7);
+}
+
+/* TEXT */
+
+.rule-text{
+font-size:18px;
+line-height:1.7;
+color:#ddd;
+}
+
+/* FINAL QUOTE */
+
+.final-quote{
+font-size:26px;
+text-align:center;
+color:#ff4444;
+margin-top:40px;
+padding:30px;
+border-top:1px solid #333;
+border-bottom:1px solid #333;
+text-shadow:
+0 0 10px #ff4444,
+0 0 25px #ff0000;
+}
+
+/* LOADER */
+
+.loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+color:#ff3300;
+z-index:999;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{opacity:0.4}
+50%{opacity:1}
+100%{opacity:0.4}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<canvas id="sparks"></canvas>
+
+<div id="loader" class="loader">LOADING MANIFEST...</div>
+
+<div class="container" id="content" style="display:none">
+
+<h1 id="title"></h1>
+
+<div class="manifest-line"></div>
+
+<div class="rule"><div class="rule-title" id="s1"></div><div class="rule-text" id="t1"></div></div>
+<div class="rule"><div class="rule-title" id="s2"></div><div class="rule-text" id="t2"></div></div>
+<div class="rule"><div class="rule-title" id="s3"></div><div class="rule-text" id="t3"></div></div>
+<div class="rule"><div class="rule-title" id="s4"></div><div class="rule-text" id="t4"></div></div>
+<div class="rule"><div class="rule-title" id="s5"></div><div class="rule-text" id="t5"></div></div>
+<div class="rule"><div class="rule-title" id="s6"></div><div class="rule-text" id="t6"></div></div>
+<div class="rule"><div class="rule-title" id="s7"></div><div class="rule-text" id="t7"></div></div>
+<div class="rule"><div class="rule-title" id="s8"></div><div class="rule-text" id="t8"></div></div>
+
+<div class="final-quote" id="quote"></div>
+
+</div>
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en"
+
+fetch("lang/guild_rules.json")
+.then(res=>res.json())
+.then(data=>{
+
+const t = data[lang] || data["en"]
+
+document.title = t.page_title
+document.getElementById("title").textContent = t.title
+
+document.getElementById("s1").textContent = t.section1
+document.getElementById("t1").innerHTML = t.text1
+document.getElementById("s2").textContent = t.section2
+document.getElementById("t2").innerHTML = t.text2
+document.getElementById("s3").textContent = t.section3
+document.getElementById("t3").innerHTML = t.text3
+document.getElementById("s4").textContent = t.section4
+document.getElementById("t4").innerHTML = t.text4
+document.getElementById("s5").textContent = t.section5
+document.getElementById("t5").innerHTML = t.text5
+document.getElementById("s6").textContent = t.section6
+document.getElementById("t6").innerHTML = t.text6
+document.getElementById("s7").textContent = t.section7
+document.getElementById("t7").innerHTML = t.text7
+document.getElementById("s8").textContent = t.section8
+document.getElementById("t8").innerHTML = t.text8
+
+document.getElementById("quote").innerHTML = t.quote
+
+document.getElementById("loader").style.display="none"
+document.getElementById("content").style.display="block"
+
+/* SECTION ANIMATION */
+
+const rules=document.querySelectorAll(".rule")
+
+rules.forEach((rule,i)=>{
+setTimeout(()=>{
+rule.style.opacity="1"
+rule.style.transform="translateY(0)"
+},200*i)
+})
+
+})
+
+/* SPARKS SYSTEM */
+
+const canvas = document.getElementById("sparks")
+const ctx = canvas.getContext("2d")
+
+canvas.width = window.innerWidth
+canvas.height = window.innerHeight
+
+let sparks=[]
+
+for(let i=0;i<80;i++){
+sparks.push({
+x:Math.random()*canvas.width,
+y:Math.random()*canvas.height,
+size:Math.random()*2+1,
+speedY:Math.random()*1+0.2,
+speedX:(Math.random()-0.5)*0.5
+})
+}
+
+function animateSparks(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height)
+
+sparks.forEach(s=>{
+
+ctx.fillStyle="rgba(255,120,0,0.8)"
+ctx.beginPath()
+ctx.arc(s.x,s.y,s.size,0,Math.PI*2)
+ctx.fill()
+
+s.y-=s.speedY
+s.x+=s.speedX
+
+if(s.y<0){
+s.y=canvas.height
+s.x=Math.random()*canvas.width
+}
+
+})
+
+requestAnimationFrame(animateSparks)
+
+}
+
+animateSparks()
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+{
+"en":{
+"page_title":"Kingdom Rules",
+"title":"Kingdom Rules",
+
+"rule1_title":"1. Definition of aggression",
+"rule1_a":"1.a. According to the agreement, aggression means any scouting or attack on bases, cities, occupied resource tiles or caravans. Arena and covert ops are exceptions.",
+"rule1_b":"1.b. Resource tiles and bases located on Cursed Ground or in the black zone around Royal City are not protected by the NAP during the Royal City Rumble event.",
+
+"rule2_title":"2. Non-Aggression Pact (NAP)",
+"rule2_a":"2.a. According to the agreement, the non-aggression pact applies only to members of the top 15 alliances. Once accepted, the rules remain in effect even if leadership changes.",
+"rule2_b":"2.b. Any player considered to be a persistent rule breaker loses NAP protection as an individual, along with their base and gathering troops. Such a player may be accepted again by decision of the NAP council.",
+
+"rule3_title":"3. Territory rules",
+"rule3_a":"3.a. All territories will be distributed according to alliance rankings at the moment the city opens. Due to the map layout, small adjustments may occur.",
+"rule3_b":"3.b. If an alliance owns a city and drops in ranking, it has 48 hours to regain the required position.",
+"rule3_c":"3.c. If the ranking is not regained, the city will be transferred to the appropriate alliance.",
+
+"back":"← Back to menu"
+},
+
+"pl":{
+"page_title":"Zasady krolestwa",
+"title":"Zasady krolestwa",
+
+"rule1_title":"1. Definicja agresji",
+"rule1_a":"1.a. Zgodnie z ustaleniami agresja oznacza kazde zwiadowanie lub atak na bazy, miasta, zajete pola surowcow lub karawany. Arena oraz covert ops sa wyjatkiem.",
+"rule1_b":"1.b. Pola surowcow i bazy znajdujace sie na Cursed Ground lub w czarnej strefie wokol Royal City nie sa objete ochrona NAP podczas wydarzenia Royal City Rumble.",
+
+"rule2_title":"2. Pakt o nieagresji (NAP)",
+"rule2_a":"2.a. Zgodnie z ustaleniami pakt o nieagresji dotyczy tylko czlonkow 15 najlepszych sojuszy. Po jego przyjeciu zasady obowiazuja nawet jesli zmieni sie przywodztwo.",
+"rule2_b":"2.b. Kazdy gracz uznany za stale naruszajacego zasady traci ochrone NAP jako jednostka, wraz ze swoja baza i zbierajacymi wojskami. Taki gracz moze zostac ponownie zaakceptowany decyzja rady NAP.",
+
+"rule3_title":"3. Zasady terytorium",
+"rule3_a":"3.a. Wszystkie terytoria beda rozdzielane zgodnie z rankingiem sojuszy w momencie otwarcia miasta. Ze wzgledu na budowe mapy mozliwe sa drobne zmiany.",
+"rule3_b":"3.b. Jesli sojusz posiada miasto i spadnie w rankingu, ma 48 godzin aby odzyskac odpowiednia pozycje.",
+"rule3_c":"3.c. Jesli ranking nie zostanie odzyskany miasto zostanie przekazane odpowiedniemu sojuszowi.",
+
+"back":"← Powrot do menu"
+},
+
+"de":{
+"page_title":"Königreichsregeln",
+"title":"Königreichsregeln",
+
+"rule1_title":"1. Definition von Aggression",
+"rule1_a":"1.a. Gemäß der Vereinbarung bedeutet Aggression jede Aufklärung oder jeden Angriff auf Basen, Städte, besetzte Ressourcenfelder oder Karawanen. Arena und covert ops sind Ausnahmen.",
+"rule1_b":"1.b. Ressourcenfelder und Basen auf Cursed Ground oder in der schwarzen Zone rund um Royal City stehen während des Royal City Rumble Events nicht unter NAP-Schutz.",
+
+"rule2_title":"2. Nichtangriffspakt (NAP)",
+"rule2_a":"2.a. Gemäß der Vereinbarung gilt der Nichtangriffspakt nur für Mitglieder der 15 besten Allianzen. Nach der Annahme bleiben die Regeln auch bei einem Führungswechsel bestehen.",
+"rule2_b":"2.b. Jeder Spieler, der als dauerhafter Regelbrecher gilt, verliert den NAP-Schutz als Einzelperson sowie für seine Basis und sammelnde Truppen. Ein solcher Spieler kann durch Entscheidung des NAP-Rates wieder akzeptiert werden.",
+
+"rule3_title":"3. Territoriumsregeln",
+"rule3_a":"3.a. Alle Territorien werden entsprechend dem Allianzen-Ranking zum Zeitpunkt der Stadteröffnung verteilt. Aufgrund des Kartenlayouts können kleine Änderungen auftreten.",
+"rule3_b":"3.b. Wenn eine Allianz eine Stadt besitzt und im Ranking fällt, hat sie 48 Stunden Zeit, die erforderliche Position zurückzuerlangen.",
+"rule3_c":"3.c. Wenn das Ranking nicht wiederhergestellt wird, wird die Stadt an die entsprechende Allianz übertragen.",
+
+"back":"← Zurück zum Menü"
+},
+
+"fr":{
+"page_title":"Règles du royaume",
+"title":"Règles du royaume",
+
+"rule1_title":"1. Définition de l'agression",
+"rule1_a":"1.a. Selon l'accord, l'agression signifie toute reconnaissance ou attaque contre des bases, villes, champs de ressources occupés ou caravanes. L'arène et les covert ops sont des exceptions.",
+"rule1_b":"1.b. Les champs de ressources et les bases situés sur le Cursed Ground ou dans la zone noire autour de Royal City ne sont pas protégés par le NAP pendant l'événement Royal City Rumble.",
+
+"rule2_title":"2. Pacte de non-agression (NAP)",
+"rule2_a":"2.a. Selon l'accord, le pacte de non-agression s'applique uniquement aux membres des 15 meilleures alliances. Une fois accepté, les règles restent en vigueur même si le leadership change.",
+"rule2_b":"2.b. Tout joueur considéré comme violant constamment les règles perd la protection NAP en tant qu'individu, ainsi que pour sa base et ses troupes de collecte. Un tel joueur peut être réaccepté par décision du conseil NAP.",
+
+"rule3_title":"3. Règles de territoire",
+"rule3_a":"3.a. Tous les territoires seront distribués selon le classement des alliances au moment de l'ouverture de la ville. En raison de la configuration de la carte, de légers ajustements peuvent être nécessaires.",
+"rule3_b":"3.b. Si une alliance possède une ville et chute dans le classement, elle dispose de 48 heures pour récupérer la position requise.",
+"rule3_c":"3.c. Si le classement n'est pas récupéré, la ville sera transférée à l'alliance appropriée.",
+
+"back":"← Retour au menu"
+},
+
+"es":{
+"page_title":"Reglas del reino",
+"title":"Reglas del reino",
+
+"rule1_title":"1. Definición de agresión",
+"rule1_a":"1.a. Según el acuerdo, la agresión significa cualquier exploración o ataque a bases, ciudades, campos de recursos ocupados o caravanas. La arena y las covert ops son excepciones.",
+"rule1_b":"1.b. Los campos de recursos y bases ubicados en Cursed Ground o en la zona negra alrededor de Royal City no están protegidos por el NAP durante el evento Royal City Rumble.",
+
+"rule2_title":"2. Pacto de no agresión (NAP)",
+"rule2_a":"2.a. Según el acuerdo, el pacto de no agresión se aplica solo a los miembros de las 15 mejores alianzas. Una vez aceptado, las reglas siguen vigentes incluso si cambia el liderazgo.",
+"rule2_b":"2.b. Cualquier jugador considerado infractor constante de las reglas pierde la protección del NAP como individuo, junto con su base y tropas recolectoras. Dicho jugador puede ser aceptado nuevamente por decisión del consejo NAP.",
+
+"rule3_title":"3. Reglas de territorio",
+"rule3_a":"3.a. Todos los territorios se distribuirán según el ranking de alianzas en el momento en que se abra la ciudad. Debido a la estructura del mapa pueden ocurrir pequeños cambios.",
+"rule3_b":"3.b. Si una alianza posee una ciudad y baja en el ranking, tiene 48 horas para recuperar la posición requerida.",
+"rule3_c":"3.c. Si el ranking no se recupera, la ciudad será transferida a la alianza correspondiente.",
+
+"back":"← Volver al menú"
+},
+
+"it":{
+"page_title":"Regole del regno",
+"title":"Regole del regno",
+
+"rule1_title":"1. Definizione di aggressione",
+"rule1_a":"1.a. Secondo l'accordo, l'aggressione significa qualsiasi ricognizione o attacco contro basi, città, campi di risorse occupati o carovane. Arena e covert ops sono eccezioni.",
+"rule1_b":"1.b. I campi di risorse e le basi situate su Cursed Ground o nella zona nera attorno a Royal City non sono protetti dal NAP durante l'evento Royal City Rumble.",
+
+"rule2_title":"2. Patto di non aggressione (NAP)",
+"rule2_a":"2.a. Secondo l'accordo, il patto di non aggressione si applica solo ai membri delle 15 migliori alleanze. Una volta accettato, le regole restano valide anche se cambia la leadership.",
+"rule2_b":"2.b. Qualsiasi giocatore considerato un trasgressore abituale perde la protezione NAP come individuo, insieme alla sua base e alle truppe in raccolta. Tale giocatore può essere riaccettato con decisione del consiglio NAP.",
+
+"rule3_title":"3. Regole territoriali",
+"rule3_a":"3.a. Tutti i territori saranno distribuiti secondo la classifica delle alleanze al momento dell'apertura della città. A causa della struttura della mappa potrebbero verificarsi piccoli cambiamenti.",
+"rule3_b":"3.b. Se un'alleanza possiede una città e scende nel ranking, ha 48 ore per recuperare la posizione richiesta.",
+"rule3_c":"3.c. Se il ranking non viene recuperato, la città verrà trasferita all'alleanza appropriata.",
+
+"back":"← Torna al menu"
+},
+
+"ru":{
+"page_title":"Правила королевства",
+"title":"Правила королевства",
+
+"rule1_title":"1. Определение агрессии",
+"rule1_a":"1.a. Согласно соглашению, агрессией считается любая разведка или атака на базы, города, занятые ресурсные поля или караваны. Арена и covert ops являются исключением.",
+"rule1_b":"1.b. Ресурсные поля и базы на Cursed Ground или в чёрной зоне вокруг Royal City не защищены NAP во время события Royal City Rumble.",
+
+"rule2_title":"2. Пакт о ненападении (NAP)",
+"rule2_a":"2.a. Согласно соглашению, пакт о ненападении распространяется только на участников 15 лучших альянсов. После принятия правила остаются в силе даже при смене руководства.",
+"rule2_b":"2.b. Любой игрок, признанный систематическим нарушителем правил, теряет защиту NAP как индивидуальный игрок вместе со своей базой и собирающими войсками. Такой игрок может быть принят обратно по решению совета NAP.",
+
+"rule3_title":"3. Правила территорий",
+"rule3_a":"3.a. Все территории будут распределены в соответствии с рейтингом альянсов на момент открытия города. Из-за структуры карты возможны небольшие изменения.",
+"rule3_b":"3.b. Если альянс владеет городом и падает в рейтинге, у него есть 48 часов, чтобы вернуть нужную позицию.",
+"rule3_c":"3.c. Если рейтинг не восстановлен, город будет передан соответствующему альянсу.",
+
+"back":"← Назад в меню"
+},
+
+"tr":{
+"page_title":"Krallık Kuralları",
+"title":"Krallık Kuralları",
+
+"rule1_title":"1. Saldırganlığın tanımı",
+"rule1_a":"1.a. Anlaşmaya göre saldırganlık; üsler, şehirler, işgal edilmiş kaynak alanları veya kervanlara yapılan herhangi bir keşif veya saldırı anlamına gelir. Arena ve covert ops istisnadır.",
+"rule1_b":"1.b. Cursed Ground üzerindeki veya Royal City çevresindeki siyah bölgede bulunan kaynak alanları ve üsler, Royal City Rumble etkinliği sırasında NAP koruması altında değildir.",
+
+"rule2_title":"2. Saldırmazlık Paktı (NAP)",
+"rule2_a":"2.a. Anlaşmaya göre saldırmazlık paktı yalnızca en iyi 15 ittifakın üyeleri için geçerlidir. Kabul edildikten sonra liderlik değişse bile kurallar geçerliliğini korur.",
+"rule2_b":"2.b. Kuralları sürekli ihlal ettiği düşünülen herhangi bir oyuncu, birey olarak NAP korumasını ve üssünü ve toplayan birliklerini kaybeder. Böyle bir oyuncu NAP konseyi kararıyla tekrar kabul edilebilir.",
+
+"rule3_title":"3. Bölge kuralları",
+"rule3_a":"3.a. Tüm bölgeler, şehir açıldığı andaki ittifak sıralamasına göre dağıtılacaktır. Harita yapısı nedeniyle küçük değişiklikler olabilir.",
+"rule3_b":"3.b. Bir ittifak bir şehre sahipse ve sıralamada düşerse, gerekli konumu geri kazanmak için 48 saati vardır.",
+"rule3_c":"3.c. Eğer sıralama geri kazanılmazsa şehir ilgili ittifaka devredilecektir.",
+
+"back":"← Menüye dön"
+},
+
+"cs":{
+"page_title":"Pravidla království",
+"title":"Pravidla království",
+
+"rule1_title":"1. Definice agrese",
+"rule1_a":"1.a. Podle dohody agrese znamená jakýkoli průzkum nebo útok na základny, města, obsazená pole surovin nebo karavany. Aréna a covert ops jsou výjimkou.",
+"rule1_b":"1.b. Pole surovin a základny nacházející se na Cursed Ground nebo v černé zóně kolem Royal City nejsou během události Royal City Rumble chráněny NAP.",
+
+"rule2_title":"2. Pakt o neútočení (NAP)",
+"rule2_a":"2.a. Podle dohody se pakt o neútočení vztahuje pouze na členy 15 nejlepších aliancí. Po přijetí zůstávají pravidla platná i při změně vedení.",
+"rule2_b":"2.b. Každý hráč považovaný za opakovaného porušovatele pravidel ztrácí ochranu NAP jako jednotlivec spolu se svou základnou a sbírajícími jednotkami. Takový hráč může být znovu přijat rozhodnutím rady NAP.",
+
+"rule3_title":"3. Pravidla území",
+"rule3_a":"3.a. Všechna území budou rozdělena podle pořadí aliancí v době otevření města. Kvůli rozložení mapy mohou nastat drobné změny.",
+"rule3_b":"3.b. Pokud aliance vlastní město a klesne v žebříčku, má 48 hodin na obnovení požadované pozice.",
+"rule3_c":"3.c. Pokud se žebříček neobnoví, město bude předáno příslušné alianci.",
+
+"back":"← Zpět do menu"
+}
+}

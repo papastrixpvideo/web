@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title></title>
+
+<style>
+
+body{
+background:#000;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+h1{
+text-align:center;
+color:#ff3300;
+font-size:44px;
+text-shadow:0 0 15px #ff3300;
+margin-bottom:10px;
+}
+
+.next{
+text-align:center;
+font-size:24px;
+margin-bottom:10px;
+}
+
+.server-note{
+color:#ff3333;
+text-align:center;
+font-size:16px;
+margin-bottom:40px;
+}
+
+.day{
+background:#111;
+padding:25px;
+border-radius:14px;
+border:1px solid #333;
+margin-bottom:25px;
+}
+
+.today{
+border:2px solid #00ff66;
+box-shadow:0 0 20px #00ff66;
+}
+
+.day-title{
+font-size:28px;
+color:#ffaa33;
+}
+
+.server{
+color:#ff3333;
+font-size:20px;
+margin-top:5px;
+}
+
+.local{
+color:#00ffff;
+font-size:20px;
+margin-top:5px;
+}
+
+.driver{
+color:#00ff66;
+margin-top:10px;
+font-size:20px;
+}
+
+.vip{
+color:#66aaff;
+font-size:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 id="title"></h1>
+
+<div id="nextCaravan" class="next"></div>
+
+<div id="server_note" class="server-note"></div>
+
+<div id="schedule"></div>
+
+</div>
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en"
+
+Promise.all([
+fetch("lang/caravan_lang.json").then(r=>r.json()),
+fetch("lang/caravan_time.json").then(r=>r.json())
+])
+.then(([translations,timeData])=>{
+
+const t = translations[lang]
+const events = timeData.events
+const offset = timeData.server_offset
+
+document.title = t.title
+document.getElementById("title").textContent = t.title
+document.getElementById("server_note").textContent = t.server_note
+
+const dayNames=[
+t.sunday,
+t.monday,
+t.tuesday,
+t.wednesday,
+t.thursday,
+t.friday,
+t.saturday
+]
+
+const schedule=document.getElementById("schedule")
+
+events.forEach(e=>{
+
+let box=document.createElement("div")
+box.className="day"
+box.id=e.day
+
+let server24 =
+String(e.hour).padStart(2,"0")+":"+
+String(e.minute).padStart(2,"0")
+
+let h12=e.hour%12 || 12
+let ampm=e.hour<12?"AM":"PM"
+
+let server12 =
+h12+":"+
+String(e.minute).padStart(2,"0")+
+" "+ampm
+
+let serverText =
+t.server_text+" "+
+server12+" ("+
+server24+") "+
+t.server_time
+
+let local = convertToLocal(e.hour,e.minute,offset)
+
+let vipText
+
+if(e.vip && e.vip === "special"){
+vipText = t.vip_sunday
+}else{
+vipText = t.vip
+}
+
+box.innerHTML=`
+
+<div class="day-title">${dayNames[e.day]}</div>
+
+<div class="server">${serverText}</div>
+
+<div class="local">
+${t.local_text} ${local} ${t.local_time}
+</div>
+
+<div class="driver">
+${t.driver} ${e.driver}
+</div>
+
+<div class="vip">
+${vipText}
+</div>
+
+`
+
+schedule.appendChild(box)
+
+})
+
+function convertToLocal(hour,minute,offset){
+
+let now=new Date()
+
+let localOffset=-now.getTimezoneOffset()/60
+
+let diff=localOffset-offset
+
+let localHour=hour+diff
+
+if(localHour>=24)localHour-=24
+if(localHour<0)localHour+=24
+
+return String(localHour).padStart(2,"0")+":"+
+String(minute).padStart(2,"0")
+
+}
+
+function nextEvent(){
+
+let now=new Date()
+let next=null
+
+events.forEach(e=>{
+
+let today=now.getDay()
+
+let diff=(e.day-today+7)%7
+
+let event=new Date()
+
+event.setUTCDate(now.getUTCDate()+diff)
+event.setUTCHours(e.hour-offset)
+event.setUTCMinutes(e.minute)
+event.setUTCSeconds(0)
+
+if(event<now){
+event.setUTCDate(event.getUTCDate()+7)
+}
+
+if(!next || event<next){
+next=event
+}
+
+})
+
+return next
+
+}
+
+function updateCountdown(){
+
+let now=new Date()
+let next=nextEvent()
+
+let diff=next-now
+
+let h=Math.floor(diff/(1000*60*60))
+let m=Math.floor((diff%(1000*60*60))/(1000*60))
+
+document.getElementById("nextCaravan").innerHTML=
+t.next_label+
+" <span style='color:#b84dff'>"+
+h+"h "+m+" min</span>"
+
+}
+
+updateCountdown()
+setInterval(updateCountdown,60000)
+
+function serverNow(){
+
+let now=new Date()
+
+let utc =
+now.getTime() +
+now.getTimezoneOffset()*60000
+
+return new Date(utc + offset*3600000)
+
+}
+
+let today = serverNow().getDay()
+
+setTimeout(()=>{
+let box=document.getElementById(today)
+if(box) box.classList.add("today")
+},200)
+
+})
+
+</script>
+
+</body>
+</html>

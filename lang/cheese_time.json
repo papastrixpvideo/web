@@ -1,0 +1,13 @@
+{
+  "server_offset": -2,
+
+  "trap1": {
+    "hour": 14,
+    "minute": 0
+  },
+
+  "trap2": {
+    "hour": 19,
+    "minute": 0
+  }
+}

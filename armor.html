@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title id="page_title"></title>
+
+<style>
+
+body{
+background:#000;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+/* LOADER */
+
+.loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+color:#ff3300;
+z-index:999;
+}
+
+/* PAGE */
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+}
+
+h1{
+text-align:center;
+color:#ff3300;
+font-size:42px;
+text-shadow:0 0 15px #ff3300;
+margin-bottom:40px;
+}
+
+.section{
+background:#111;
+border:1px solid #333;
+border-radius:14px;
+padding:25px;
+margin-bottom:30px;
+}
+
+.section-title{
+color:#ffaa33;
+font-size:26px;
+margin-bottom:15px;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+}
+
+.step{
+margin-top:12px;
+font-size:18px;
+}
+
+.icon{
+width:24px;
+height:24px;
+vertical-align:middle;
+margin-left:6px;
+}
+
+.blue{
+color:#00bfff;
+font-weight:bold;
+}
+
+.back{
+display:block;
+text-align:center;
+margin-top:40px;
+color:#888;
+text-decoration:none;
+}
+
+.back:hover{
+color:white;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="loader" id="loader">
+Loading...
+</div>
+
+<div class="container">
+
+<h1 id="title"></h1>
+
+<div class="section">
+
+<div class="section-title" id="why_title"></div>
+
+<p id="why1"></p>
+<p id="why2"></p>
+<p id="why3"></p>
+
+</div>
+
+
+<div class="section">
+
+<div class="section-title" id="order_title"></div>
+
+<div id="steps"></div>
+
+</div>
+
+
+<div class="section">
+
+<div class="section-title" id="upgrade_title"></div>
+
+<p id="u1"></p>
+<p id="u2"></p>
+<p id="u3"></p>
+<p id="u4"></p>
+
+</div>
+
+<a class="back" href="menu.html" id="back"></a>
+
+</div>
+
+
+<script>
+
+const lang = localStorage.getItem("lang") || "en";
+
+fetch("lang/armor.json")
+
+.then(res=>res.json())
+
+.then(data=>{
+
+const t = data[lang] || data["en"];
+
+document.title = t.page_title;
+
+document.getElementById("title").textContent = t.title;
+
+document.getElementById("why_title").textContent = t.why_title;
+document.getElementById("why1").textContent = t.why1;
+document.getElementById("why2").textContent = t.why2;
+document.getElementById("why3").textContent = t.why3;
+
+document.getElementById("order_title").textContent = t.order_title;
+
+/* GENERATE STEPS */
+
+const steps = document.getElementById("steps");
+
+for(let i=1;i<=20;i++){
+
+if(!t["s"+i]) continue;
+
+let icon="";
+
+if(i==1||i==3) icon="pic/d1.jpg";
+if(i==2||i==4) icon="pic/d2.jpg";
+if(i==5||i==7||i==9||i==11||i==13||i==15||i==17||i==19) icon="pic/d3.jpg";
+if(i==6||i==8||i==10||i==12||i==14||i==16||i==18||i==20) icon="pic/d4.jpg";
+
+const div=document.createElement("div");
+div.className="step";
+
+if(icon){
+div.innerHTML=t["s"+i]+' <img src="'+icon+'" class="icon">';
+}else{
+div.textContent=t["s"+i];
+}
+
+steps.appendChild(div);
+
+}
+
+document.getElementById("upgrade_title").textContent = t.upgrade_title;
+
+document.getElementById("u1").innerHTML = t.u1;
+document.getElementById("u2").innerHTML = t.u2;
+document.getElementById("u3").innerHTML = t.u3;
+document.getElementById("u4").innerHTML = t.u4;
+
+document.getElementById("back").textContent = t.back;
+
+document.getElementById("loader").style.display="none";
+
+});
+
+</script>
+
+</body>
+</html>

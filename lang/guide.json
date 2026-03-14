@@ -1,0 +1,208 @@
+{
+"en":{
+"page_title":"Team Building Guide",
+"title":"Team Building Guide",
+
+"step1_title":"1. Remove equipment",
+"step1_text":"Remove all armor and weapons from every hero so that none of them have any equipment equipped.",
+
+"step2_title":"2. Open the hero book",
+"step2_text":"Open the hero book to see the full list of heroes.",
+
+"step3_title":"3. Create team #1",
+"tank1":"Find the strongest hero with the shield icon and place them in the front left position. This hero will be the main tank.",
+"tank2":"Find the next strongest hero with the shield icon and place them in the front right position.",
+"dps1":"Find the strongest hero with the explosion icon and place them in the back left position.",
+"dps2":"Find the next strongest hero with the explosion icon and place them in the back right position.",
+"support":"Find the strongest hero with the bottle icon and place them in the middle back position.",
+
+"step4_title":"4. Create teams 2–4",
+"step4_text":"Build the remaining teams using the same structure.",
+
+"back":"← Back to menu"
+},
+
+"pl":{
+"page_title":"Przewodnik budowy drużyny",
+"title":"Przewodnik budowy drużyny",
+
+"step1_title":"1. Zdejmij ekwipunek",
+"step1_text":"Zdejmij całą zbroję i broń ze wszystkich bohaterów, aby każdy bohater nie miał żadnego ekwipunku.",
+
+"step2_title":"2. Otwórz księgę bohaterów",
+"step2_text":"Otwórz księgę bohaterów, aby zobaczyć pełną listę bohaterów.",
+
+"step3_title":"3. Utwórz drużynę nr 1",
+"tank1":"Znajdź najsilniejszego bohatera z ikoną tarczy i umieść go na przedniej lewej pozycji. Ten bohater będzie głównym tankiem.",
+"tank2":"Znajdź kolejnego najsilniejszego bohatera z ikoną tarczy i umieść go na przedniej prawej pozycji.",
+"dps1":"Znajdź najsilniejszego bohatera z ikoną eksplozji i umieść go z tyłu po lewej stronie.",
+"dps2":"Znajdź kolejnego najsilniejszego bohatera z ikoną eksplozji i umieść go z tyłu po prawej stronie.",
+"support":"Znajdź najsilniejszego bohatera z ikoną butelki i umieść go na środkowej tylnej pozycji.",
+
+"step4_title":"4. Utwórz drużyny 2–4",
+"step4_text":"Zbuduj pozostałe drużyny używając tej samej struktury.",
+
+"back":"← Powrót do menu"
+},
+
+"de":{
+"page_title":"Teamaufbau-Leitfaden",
+"title":"Teamaufbau-Leitfaden",
+
+"step1_title":"1. Ausrüstung entfernen",
+"step1_text":"Entferne alle Rüstungen und Waffen von allen Helden, sodass keiner der Helden Ausrüstung trägt.",
+
+"step2_title":"2. Heldenbuch öffnen",
+"step2_text":"Öffne das Heldenbuch, um die vollständige Liste der Helden zu sehen.",
+
+"step3_title":"3. Team Nr. 1 erstellen",
+"tank1":"Finde den stärksten Helden mit dem Schildsymbol und platziere ihn auf der vorderen linken Position. Dieser Held wird der Haupttank sein.",
+"tank2":"Finde den zweitstärksten Helden mit dem Schildsymbol und platziere ihn auf der vorderen rechten Position.",
+"dps1":"Finde den stärksten Helden mit dem Explosionssymbol und platziere ihn hinten links.",
+"dps2":"Finde den zweitstärksten Helden mit dem Explosionssymbol und platziere ihn hinten rechts.",
+"support":"Finde den stärksten Helden mit dem Flaschensymbol und platziere ihn auf der mittleren hinteren Position.",
+
+"step4_title":"4. Teams 2–4 erstellen",
+"step4_text":"Baue die übrigen Teams mit der gleichen Struktur.",
+
+"back":"← Zurück zum Menü"
+},
+
+"fr":{
+"page_title":"Guide de création d'équipe",
+"title":"Guide de création d'équipe",
+
+"step1_title":"1. Retirer l'équipement",
+"step1_text":"Retirez toutes les armures et armes de tous les héros afin qu'aucun d'entre eux n'ait d'équipement.",
+
+"step2_title":"2. Ouvrir le livre des héros",
+"step2_text":"Ouvrez le livre des héros pour voir la liste complète des héros.",
+
+"step3_title":"3. Créer l'équipe n°1",
+"tank1":"Trouvez le héros le plus puissant avec l'icône de bouclier et placez-le en position avant gauche. Ce héros sera le tank principal.",
+"tank2":"Trouvez le héros suivant le plus puissant avec l'icône de bouclier et placez-le en position avant droite.",
+"dps1":"Trouvez le héros le plus puissant avec l'icône d'explosion et placez-le à l'arrière gauche.",
+"dps2":"Trouvez le héros suivant le plus puissant avec l'icône d'explosion et placez-le à l'arrière droit.",
+"support":"Trouvez le héros le plus puissant avec l'icône de bouteille et placez-le au centre arrière.",
+
+"step4_title":"4. Créer les équipes 2–4",
+"step4_text":"Construisez les équipes restantes en utilisant la même structure.",
+
+"back":"← Retour au menu"
+},
+
+"es":{
+"page_title":"Guía de formación de equipo",
+"title":"Guía de formación de equipo",
+
+"step1_title":"1. Quitar el equipo",
+"step1_text":"Quita toda la armadura y armas de todos los héroes para que ninguno tenga equipo equipado.",
+
+"step2_title":"2. Abrir el libro de héroes",
+"step2_text":"Abre el libro de héroes para ver la lista completa de héroes.",
+
+"step3_title":"3. Crear equipo nº1",
+"tank1":"Encuentra al héroe más fuerte con el icono de escudo y colócalo en la posición frontal izquierda. Este héroe será el tanque principal.",
+"tank2":"Encuentra al siguiente héroe más fuerte con el icono de escudo y colócalo en la posición frontal derecha.",
+"dps1":"Encuentra al héroe más fuerte con el icono de explosión y colócalo en la posición trasera izquierda.",
+"dps2":"Encuentra al siguiente héroe más fuerte con el icono de explosión y colócalo en la posición trasera derecha.",
+"support":"Encuentra al héroe más fuerte con el icono de botella y colócalo en la posición central trasera.",
+
+"step4_title":"4. Crear equipos 2–4",
+"step4_text":"Construye los equipos restantes usando la misma estructura.",
+
+"back":"← Volver al menú"
+},
+
+"it":{
+"page_title":"Guida alla creazione della squadra",
+"title":"Guida alla creazione della squadra",
+
+"step1_title":"1. Rimuovi l'equipaggiamento",
+"step1_text":"Rimuovi tutte le armature e le armi da tutti gli eroi in modo che nessuno abbia equipaggiamento.",
+
+"step2_title":"2. Apri il libro degli eroi",
+"step2_text":"Apri il libro degli eroi per vedere l'elenco completo degli eroi.",
+
+"step3_title":"3. Crea la squadra n°1",
+"tank1":"Trova l'eroe più forte con l'icona dello scudo e posizionalo nella posizione anteriore sinistra. Questo eroe sarà il tank principale.",
+"tank2":"Trova il secondo eroe più forte con l'icona dello scudo e posizionalo nella posizione anteriore destra.",
+"dps1":"Trova l'eroe più forte con l'icona dell'esplosione e posizionalo nella posizione posteriore sinistra.",
+"dps2":"Trova il secondo eroe più forte con l'icona dell'esplosione e posizionalo nella posizione posteriore destra.",
+"support":"Trova l'eroe più forte con l'icona della bottiglia e posizionalo nella posizione centrale posteriore.",
+
+"step4_title":"4. Crea le squadre 2–4",
+"step4_text":"Costruisci le squadre rimanenti usando la stessa struttura.",
+
+"back":"← Torna al menu"
+},
+
+"ru":{
+"page_title":"Руководство по созданию команды",
+"title":"Руководство по созданию команды",
+
+"step1_title":"1. Снимите снаряжение",
+"step1_text":"Снимите всю броню и оружие со всех героев, чтобы ни у одного героя не было экипировки.",
+
+"step2_title":"2. Откройте книгу героев",
+"step2_text":"Откройте книгу героев, чтобы увидеть полный список героев.",
+
+"step3_title":"3. Создайте команду №1",
+"tank1":"Найдите самого сильного героя с иконкой щита и поместите его в переднюю левую позицию. Этот герой будет основным танком.",
+"tank2":"Найдите следующего по силе героя с иконкой щита и поместите его в переднюю правую позицию.",
+"dps1":"Найдите самого сильного героя с иконкой взрыва и поместите его в заднюю левую позицию.",
+"dps2":"Найдите следующего по силе героя с иконкой взрыва и поместите его в заднюю правую позицию.",
+"support":"Найдите самого сильного героя с иконкой бутылки и поместите его в центральную заднюю позицию.",
+
+"step4_title":"4. Создайте команды 2–4",
+"step4_text":"Постройте оставшиеся команды, используя ту же структуру.",
+
+"back":"← Назад в меню"
+},
+
+"tr":{
+"page_title":"Takım Kurma Rehberi",
+"title":"Takım Kurma Rehberi",
+
+"step1_title":"1. Ekipmanı çıkar",
+"step1_text":"Tüm kahramanlardan tüm zırh ve silahları çıkarın, böylece hiçbir kahramanın ekipmanı kalmasın.",
+
+"step2_title":"2. Kahraman kitabını aç",
+"step2_text":"Tüm kahramanların listesini görmek için kahraman kitabını açın.",
+
+"step3_title":"3. 1 numaralı takımı oluştur",
+"tank1":"Kalkan simgesine sahip en güçlü kahramanı bulun ve onu ön sol pozisyona yerleştirin. Bu kahraman ana tank olacaktır.",
+"tank2":"Kalkan simgesine sahip bir sonraki en güçlü kahramanı bulun ve onu ön sağ pozisyona yerleştirin.",
+"dps1":"Patlama simgesine sahip en güçlü kahramanı bulun ve onu arka sol pozisyona yerleştirin.",
+"dps2":"Patlama simgesine sahip bir sonraki en güçlü kahramanı bulun ve onu arka sağ pozisyona yerleştirin.",
+"support":"Şişe simgesine sahip en güçlü kahramanı bulun ve onu orta arka pozisyona yerleştirin.",
+
+"step4_title":"4. Takımlar 2–4 oluştur",
+"step4_text":"Aynı yapıyı kullanarak kalan takımları oluşturun.",
+
+"back":"← Menüye dön"
+},
+
+"cs":{
+"page_title":"Průvodce sestavením týmu",
+"title":"Průvodce sestavením týmu",
+
+"step1_title":"1. Sundej vybavení",
+"step1_text":"Sundej veškeré brnění a zbraně ze všech hrdinů, aby žádný hrdina neměl vybavení.",
+
+"step2_title":"2. Otevři knihu hrdinů",
+"step2_text":"Otevři knihu hrdinů, abys viděl kompletní seznam hrdinů.",
+
+"step3_title":"3. Vytvoř tým č.1",
+"tank1":"Najdi nejsilnějšího hrdinu s ikonou štítu a umísti ho na přední levou pozici. Tento hrdina bude hlavní tank.",
+"tank2":"Najdi dalšího nejsilnějšího hrdinu s ikonou štítu a umísti ho na přední pravou pozici.",
+"dps1":"Najdi nejsilnějšího hrdinu s ikonou exploze a umísti ho na zadní levou pozici.",
+"dps2":"Najdi dalšího nejsilnějšího hrdinu s ikonou exploze a umísti ho na zadní pravou pozici.",
+"support":"Najdi nejsilnějšího hrdinu s ikonou lahve a umísti ho na střední zadní pozici.",
+
+"step4_title":"4. Vytvoř týmy 2–4",
+"step4_text":"Postav zbývající týmy pomocí stejné struktury.",
+
+"back":"← Zpět do menu"
+}
+}

@@ -1,0 +1,265 @@
+{
+"en":{
+"title":"Guild Caravan Schedule",
+"next_label":"Next caravan departs in",
+"server_note":"Highlighted day is based on server time (UTC-2)",
+
+"monday":"Monday",
+"tuesday":"Tuesday",
+"wednesday":"Wednesday",
+"thursday":"Thursday",
+"friday":"Friday",
+"saturday":"Saturday",
+"sunday":"Sunday",
+
+"server_text":"Caravan departs at:",
+"server_time":"server time",
+
+"local_text":"Caravan departs at:",
+"local_time":"your local time",
+
+"driver":"Driver:",
+"vip":"VIP chooses the driver",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"pl":{
+"title":"Harmonogram Karawan Gildii",
+"next_label":"Nastepna karawana wyrusza za",
+"server_note":"Podswietlony dzien oparty jest na czasie serwera (UTC-2)",
+
+"monday":"Poniedzialek",
+"tuesday":"Wtorek",
+"wednesday":"Sroda",
+"thursday":"Czwartek",
+"friday":"Piatek",
+"saturday":"Sobota",
+"sunday":"Niedziela",
+
+"server_text":"Karawana wyrusza o:",
+"server_time":"czas serwera",
+
+"local_text":"Karawana wyrusza o:",
+"local_time":"twojego czasu lokalnego",
+
+"driver":"Kierowca:",
+"vip":"VIP wybiera kierowca",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"de":{
+"title":"Gilden-Karawanenplan",
+"next_label":"Die nächste Karawane startet in",
+"server_note":"Der hervorgehobene Tag basiert auf der Serverzeit (UTC-2)",
+
+"monday":"Montag",
+"tuesday":"Dienstag",
+"wednesday":"Mittwoch",
+"thursday":"Donnerstag",
+"friday":"Freitag",
+"saturday":"Samstag",
+"sunday":"Sonntag",
+
+"server_text":"Karawane startet um:",
+"server_time":"Serverzeit",
+
+"local_text":"Karawane startet um:",
+"local_time":"deiner lokalen Zeit",
+
+"driver":"Fahrer:",
+"vip":"VIP wählt den Fahrer",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"fr":{
+"title":"Calendrier de la caravane de guilde",
+"next_label":"La prochaine caravane part dans",
+"server_note":"Le jour surligné est basé sur l'heure du serveur (UTC-2)",
+
+"monday":"Lundi",
+"tuesday":"Mardi",
+"wednesday":"Mercredi",
+"thursday":"Jeudi",
+"friday":"Vendredi",
+"saturday":"Samedi",
+"sunday":"Dimanche",
+
+"server_text":"La caravane part à :",
+"server_time":"heure du serveur",
+
+"local_text":"La caravane part à :",
+"local_time":"votre heure locale",
+
+"driver":"Conducteur :",
+"vip":"Le VIP choisit le conducteur",
+"vip_sunday":"VIP : Nollar / Yenguin"
+},
+
+"es":{
+"title":"Horario de la Caravana de la Alianza",
+"next_label":"La próxima caravana sale en",
+"server_note":"El día resaltado se basa en la hora del servidor (UTC-2)",
+
+"monday":"Lunes",
+"tuesday":"Martes",
+"wednesday":"Miércoles",
+"thursday":"Jueves",
+"friday":"Viernes",
+"saturday":"Sábado",
+"sunday":"Domingo",
+
+"server_text":"La caravana sale a las:",
+"server_time":"hora del servidor",
+
+"local_text":"La caravana sale a las:",
+"local_time":"tu hora local",
+
+"driver":"Conductor:",
+"vip":"El VIP elige al conductor",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"it":{
+"title":"Programma della Carovana della Gilda",
+"next_label":"La prossima carovana parte tra",
+"server_note":"Il giorno evidenziato si basa sull'orario del server (UTC-2)",
+
+"monday":"Lunedì",
+"tuesday":"Martedì",
+"wednesday":"Mercoledì",
+"thursday":"Giovedì",
+"friday":"Venerdì",
+"saturday":"Sabato",
+"sunday":"Domenica",
+
+"server_text":"La carovana parte alle:",
+"server_time":"ora del server",
+
+"local_text":"La carovana parte alle:",
+"local_time":"la tua ora locale",
+
+"driver":"Conducente:",
+"vip":"Il VIP sceglie il conducente",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"ru":{
+"title":"Расписание каравана гильдии",
+"next_label":"Следующий караван отправится через",
+"server_note":"Выделенный день основан на времени сервера (UTC-2)",
+
+"monday":"Понедельник",
+"tuesday":"Вторник",
+"wednesday":"Среда",
+"thursday":"Четверг",
+"friday":"Пятница",
+"saturday":"Суббота",
+"sunday":"Воскресенье",
+
+"server_text":"Караван отправляется в:",
+"server_time":"время сервера",
+
+"local_text":"Караван отправляется в:",
+"local_time":"ваше местное время",
+
+"driver":"Водитель:",
+"vip":"VIP выбирает водителя",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"tr":{
+"title":"Lonca Kervanı Programı",
+"next_label":"Bir sonraki kervan şu süre sonra yola çıkacak",
+"server_note":"Vurgulanan gün sunucu saatine göre belirlenmiştir (UTC-2)",
+
+"monday":"Pazartesi",
+"tuesday":"Salı",
+"wednesday":"Çarşamba",
+"thursday":"Perşembe",
+"friday":"Cuma",
+"saturday":"Cumartesi",
+"sunday":"Pazar",
+
+"server_text":"Kervan şu saatte yola çıkar:",
+"server_time":"sunucu saati",
+
+"local_text":"Kervan şu saatte yola çıkar:",
+"local_time":"yerel saatine göre",
+
+"driver":"Sürücü:",
+"vip":"VIP sürücüyü seçer",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"cs":{
+"title":"Harmonogram karavany gildy",
+"next_label":"Další karavana vyrazí za",
+"server_note":"Zvýrazněný den vychází z času serveru (UTC-2)",
+
+"monday":"Pondělí",
+"tuesday":"Úterý",
+"wednesday":"Středa",
+"thursday":"Čtvrtek",
+"friday":"Pátek",
+"saturday":"Sobota",
+"sunday":"Neděle",
+
+"server_text":"Karavana vyráží v:",
+"server_time":"čas serveru",
+
+"local_text":"Karavana vyráží v:",
+"local_time":"tvého místního času",
+
+"driver":"Řidič:",
+"vip":"VIP vybírá řidiče",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"pt":{
+"title":"Cronograma da Caravana da Guilda",
+"next_label":"A próxima caravana parte em",
+"server_note":"O dia destacado é baseado no horário do servidor (UTC-2)",
+
+"monday":"Segunda-feira",
+"tuesday":"Terça-feira",
+"wednesday":"Quarta-feira",
+"thursday":"Quinta-feira",
+"friday":"Sexta-feira",
+"saturday":"Sábado",
+"sunday":"Domingo",
+
+"server_text":"A caravana parte às:",
+"server_time":"horário do servidor",
+
+"local_text":"A caravana parte às:",
+"local_time":"seu horário local",
+
+"driver":"Motorista:",
+"vip":"O VIP escolhe o motorista",
+"vip_sunday":"VIP: Nollar / Yenguin"
+},
+
+"br":{
+"title":"Cronograma da Caravana da Guilda",
+"next_label":"A próxima caravana parte em",
+"server_note":"O dia destacado é baseado no horário do servidor (UTC-2)",
+
+"monday":"Segunda-feira",
+"tuesday":"Terça-feira",
+"wednesday":"Quarta-feira",
+"thursday":"Quinta-feira",
+"friday":"Sexta-feira",
+"saturday":"Sábado",
+"sunday":"Domingo",
+
+"server_text":"A caravana parte às:",
+"server_time":"horário do servidor",
+
+"local_text":"A caravana parte às:",
+"local_time":"seu horário local",
+
+"driver":"Motorista:",
+"vip":"O VIP escolhe o motorista",
+"vip_sunday":"VIP: Nollar / Yenguin"
+}
+}
